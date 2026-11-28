@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -71,6 +72,7 @@ public class Player : MonoBehaviour
     #region Update 
     void Update()
     {
+        //Debug.Log(lives);
         if (CheckForDeath()) Debug.Log("YOU DIED.");
     }
     
@@ -172,6 +174,7 @@ public class Player : MonoBehaviour
     public void Damage(float amount)
     {
         lives -= amount;
+        lives = Mathf.Round(lives * 100f) / 100f;
         lives = Mathf.Clamp(lives, 0f, maxLives);
     }
     public void Heal(float amount)
