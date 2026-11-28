@@ -13,9 +13,12 @@ public class Player : MonoBehaviour
 
     #region Health & Stamina Variables
     [Header ("Health & Stamina")]
+    [SerializeField] private float maxLives = 3f;
+    [SerializeField] private float lives = 3f;
     [SerializeField] private float maxStamina = 60f;
     [SerializeField] private float staminaRegenerationRate = 12f;
     [SerializeField] private float staminaMultiplier = 84f;
+    [SerializeField] private float staminaRegenWaitTime = 2f;
     private float stamina = 60f;
     private bool staminaRegenerating = false;
     #endregion
@@ -60,6 +63,7 @@ public class Player : MonoBehaviour
 
     private void InitialiseHealthStamina()
     {
+        lives = maxLives;
         stamina = maxStamina;
     }
     #endregion
@@ -67,6 +71,7 @@ public class Player : MonoBehaviour
     #region Update 
     void Update()
     {
+        if (CheckForDeath()) Debug.Log("YOU DIED.");
     }
     
     void FixedUpdate()
@@ -149,7 +154,7 @@ public class Player : MonoBehaviour
     }
     private IEnumerator WaitForStaminaRegeneration()
     {
-        yield return new WaitForSeconds(2f);
+        yield return new WaitForSeconds(staminaRegenWaitTime);
         StartCoroutine(RegenerateStamina());
     }
 
@@ -160,6 +165,25 @@ public class Player : MonoBehaviour
         stamina = Mathf.Clamp(stamina, 0f, maxStamina);
         yield return new WaitForFixedUpdate();
         StartCoroutine(RegenerateStamina());
+    }
+    #endregion
+
+    #region Health
+    public void Damage(float amount)
+    {
+        lives -= amount;
+        lives = Mathf.Clamp(lives, 0f, maxLives);
+    }
+    public void Heal(float amount)
+    {
+        lives += amount;
+        lives = Mathf.Clamp(lives, 0f, maxLives);
+    }
+
+    private bool CheckForDeath()
+    {
+        if (lives <= 0) return true;
+        else return false;
     }
     #endregion
 
