@@ -47,14 +47,14 @@ public class Enemy : MonoBehaviour
 
     #region Dependencies 
     private Rigidbody2D rb;
-    public GameObject player;
+    private Player player;
     #endregion
 
     #region Start 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        player = GameObject.FindGameObjectWithTag("Player");
+        player = GameObject.FindGameObjectWithTag("Player").GetComponent<Player>();
         eyePosition = Vector2.up * eyeHeight + Vector2.right * eyeOffset;
         StartPatrol();
     }
