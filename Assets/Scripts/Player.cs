@@ -14,13 +14,13 @@ public class Player : MonoBehaviour
 
     #region Health & Stamina Variables
     [Header ("Health & Stamina")]
-    [SerializeField] private float maxLives = 3f;
-    [SerializeField] private float lives = 3f;
-    [SerializeField] private float maxStamina = 60f;
+    public float maxLives = 3f;
+    public float lives = 3f;
+    public float maxStamina = 60f;
     [SerializeField] private float staminaRegenerationRate = 12f;
     [SerializeField] private float staminaMultiplier = 84f;
     [SerializeField] private float staminaRegenWaitTime = 2f;
-    private float stamina = 60f;
+    public float stamina = 60f;
     private bool staminaRegenerating = false;
     #endregion
 
@@ -39,10 +39,10 @@ public class Player : MonoBehaviour
     private bool sprinting = false;
     #endregion
 
-    #region Inventory Variables
-    [Header ("Inventory")]
-    [SerializeField] private string[] collectableItems;
-    private int[] itemsCollected;
+    #region Collectable Item Variables
+    [Header ("Collectable Items")]
+    public ItemDefinition[] collectableItems;
+    public int[] itemsCollected;
     #endregion
 
     #region Awake 
@@ -210,7 +210,7 @@ public class Player : MonoBehaviour
         {
             for (int i = 0; i < collectableItems.Length; i++)
             {
-                if (collision.name.Contains(collectableItems[i]))
+                if (collision.name == collectableItems[i].displayName)
                 {
                     itemsCollected[i] += 1;
                     Destroy(collision.gameObject);

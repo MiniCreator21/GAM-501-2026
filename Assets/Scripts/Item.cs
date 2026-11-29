@@ -6,6 +6,7 @@ public class Item : MonoBehaviour
 {
     [SerializeField] private ItemDefinition definition;
 
+    public Sprite sprite;
     private SpriteRenderer spriteRenderer;
     private PolygonCollider2D polygonCollider;
 
@@ -14,7 +15,9 @@ public class Item : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         if (definition != null)
         {
-            spriteRenderer.sprite = definition.sprite;
+            name = definition.displayName;
+            sprite = definition.sprite;
+            spriteRenderer.sprite = sprite;
             polygonCollider = transform.AddComponent<PolygonCollider2D>();
             if (definition.collectable) tag = "Collectable";
         }
