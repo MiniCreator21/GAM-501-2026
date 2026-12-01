@@ -8,7 +8,7 @@ public class SFXTest : MonoBehaviour
     [SerializeField] private GameObject mine;
     private bool sprinting = false;
 
-    //public AK.Wwise.Event Player_Swim;
+    public AK.Wwise.Event Player_Swim;
     //public AK.Wwise.Event Player_Swim_SprintBurst;
     //public AK.Wwise.Event Player_Defeated;
     //public AK.Wwise.Event Player_Hurt;
@@ -26,8 +26,8 @@ public class SFXTest : MonoBehaviour
     void Start()
     {
         sprinting = false;
-        //AkSoundEngine.SetSwitch("Player_Swim_Switch", "Player_Swim_Normal", player);
-        //Player_Swim.Post(player);
+        AkSoundEngine.SetSwitch("Player_Swim_Switch", "Player_Swim_Normal", player);
+        Player_Swim.Post(player);
         //Poison.Post(poison);
     }
 
@@ -37,10 +37,10 @@ public class SFXTest : MonoBehaviour
         switch (sprinting)
         {
             case true:
-                //AkSoundEngine.SetSwitch("Player_Swim_Switch", "Player_Swim_Sprint", player);
+                AkSoundEngine.SetSwitch("Player_Swim_Switch", "Player_Swim_Sprint", player);
             break;
             case false:
-                //AkSoundEngine.SetSwitch("Player_Swim_Switch", "Player_Swim_Normal", player);
+                AkSoundEngine.SetSwitch("Player_Swim_Switch", "Player_Swim_Normal", player);
             break;
         }
     }

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{A332FC6E-563B-4386-AA0D-38909FB54EA8}" SchemaVersion="139">
+	<Switches>
+		<WorkUnit Name="Default Work Unit" ID="{A332FC6E-563B-4386-AA0D-38909FB54EA8}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="Player_Swim_Switch" ID="{D49B74F1-B56A-4287-A76A-9D35143584D9}">
+					<ChildrenList>
+						<Switch Name="Swim_Normal" ID="{897083AF-CDBB-46E1-AFE1-A3516771092C}"/>
+						<Switch Name="Swim_Sprint" ID="{2304C44A-03AC-4792-A6CE-221B6E04FE97}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

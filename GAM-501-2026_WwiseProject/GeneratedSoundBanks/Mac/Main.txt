@@ -1,0 +1,16 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2240910551	Music_LevelOne			\Default Work Unit\Music_LevelOne	
+	3395270329	Player_Swim			\Default Work Unit\Player_Swim	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	371549192	Player_Swim_Switch			\Default Work Unit\Player_Swim_Switch	
+
+Switch	ID	Name	Switch Group			Notes
+	3539607328	Player_Swim_Sprint	Player_Swim_Switch			
+	3963403317	Player_Swim_Normal	Player_Swim_Switch			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	841446409	mus_temp_level_01	.cache\C8\{C83D3A7B-D69F-2C9D-7620-B771C760AC45}.wem		\Containers\Default Work Unit\Level 1 Music\mus_temp_level_01\mus_temp_level_01		15465440
+	928629718	Swim Normal	.cache\56\{56872734-5E86-BD8A-7556-0CAE21F03210}.wem		\Containers\Default Work Unit\Swimming Switch\Swim Normal		243396
+	1061118652	Swim Sprint	.cache\F9\{F91BD828-768E-CD4B-836E-57CA53DD65B7}.wem		\Containers\Default Work Unit\Swimming Switch\Swim Sprint		774464
+

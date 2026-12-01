@@ -1,0 +1,121 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "3161908922",
+    "Type": "User",
+    "GUID": "{C2D1C8D0-F76B-4D88-B778-0182D7F44A83}",
+    "Language": "SFX",
+    "Hash": "{DA3FF931-762A-7451-05F2-2924D96E00CA}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
+    "ShortName": "Main",
+    "Path": "Main.bnk",
+    "Media": [
+     {
+      "Id": "841446409",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "mus_temp_level_01.wav",
+      "CachePath": "C8/{C83D3A7B-D69F-2C9D-7620-B771C760AC45}.wem"
+     },
+     {
+      "Id": "928629718",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sprint Sound 1.wav",
+      "CachePath": "56/{56872734-5E86-BD8A-7556-0CAE21F03210}.wem"
+     },
+     {
+      "Id": "1061118652",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sprint Sound 2.wav",
+      "CachePath": "F9/{F91BD828-768E-CD4B-836E-57CA53DD65B7}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2240910551",
+      "Name": "Music_LevelOne",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_LevelOne",
+      "GUID": "{B649404C-CB15-4E73-AA3C-04DAE09D51AD}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "841446409"
+       }
+      ]
+     },
+     {
+      "Id": "3395270329",
+      "Name": "Player_Swim",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player_Swim",
+      "GUID": "{F7FA509E-AABC-473F-9371-3938A2D25EF1}",
+      "DurationType": "Mixed",
+      "DurationMin": "4.03283",
+      "DurationMax": "Infinite",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "371549192",
+         "Id": "3539607328",
+         "GUID": "{2304C44A-03AC-4792-A6CE-221B6E04FE97}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "1061118652"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "371549192",
+         "Id": "3963403317",
+         "GUID": "{897083AF-CDBB-46E1-AFE1-A3516771092C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "928629718"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "371549192",
+      "Name": "Player_Swim_Switch",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Player_Swim_Switch",
+      "GUID": "{D49B74F1-B56A-4287-A76A-9D35143584D9}",
+      "Switches": [
+       {
+        "Id": "3539607328",
+        "Name": "Player_Swim_Sprint",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Player_Swim_Switch\\Player_Swim_Sprint",
+        "GUID": "{2304C44A-03AC-4792-A6CE-221B6E04FE97}"
+       },
+       {
+        "Id": "3963403317",
+        "Name": "Player_Swim_Normal",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Player_Swim_Switch\\Player_Swim_Normal",
+        "GUID": "{897083AF-CDBB-46E1-AFE1-A3516771092C}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{A13F3E4A-384F-B487-5D26-45470BC2E6F7}"
+ }
+}

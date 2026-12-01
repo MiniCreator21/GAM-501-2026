@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" SchemaVersion="139">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Player_Swim" ID="{F7FA509E-AABC-473F-9371-3938A2D25EF1}">
+					<ChildrenList>
+						<Action Name="" ID="{4D8C8B62-D8F8-45E2-AA5C-680837008B04}" ShortID="729967962">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Swimming Switch" ID="{698DA3FE-781A-4776-A2F0-406CD12914F2}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

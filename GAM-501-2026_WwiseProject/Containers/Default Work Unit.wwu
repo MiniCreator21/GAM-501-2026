@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}" SchemaVersion="139">
+	<Containers>
+		<WorkUnit Name="Default Work Unit" ID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchContainer Name="Swimming Switch" ID="{698DA3FE-781A-4776-A2F0-406CD12914F2}" ShortID="338358734">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Swim_Normal" ID="{897083AF-CDBB-46E1-AFE1-A3516771092C}" WorkUnitID="{A332FC6E-563B-4386-AA0D-38909FB54EA8}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="Player_Swim_Switch" ID="{D49B74F1-B56A-4287-A76A-9D35143584D9}" WorkUnitID="{A332FC6E-563B-4386-AA0D-38909FB54EA8}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Swim Normal" ID="{2A7653B8-64FA-4B1C-884F-F539DD77F9E7}" ShortID="911926236">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>64</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Sprint Sound 1" ID="{00DEDD07-FE1A-4A28-9623-DBF51055677A}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="0.2208"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.24403"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.3248"/>
+										<Property Name="TrimEnd" Type="Real64" Value="2.59197"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Sprint Sound 1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="928629718"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Sprint Sound 1" ID="{00DEDD07-FE1A-4A28-9623-DBF51055677A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Swim Sprint" ID="{55F1E42B-CD9A-4D03-AFAC-9736F743AD79}" ShortID="695975169">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Sprint Sound 2" ID="{F7FC205C-C843-43EB-A114-77ACD0F854EF}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0"/>
+										<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="4.03283"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Sprint Sound 2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1061118652"/>
+									</MediaIDList>
+									<ObjectLists>
+										<ObjectList Name="Markers">
+											<Marker Name="" ID="{B90648A9-F42F-4E1B-BB73-F6B952BD5816}">
+												<PropertyList>
+													<Property Name="Label" Type="string" Value="Tempo: 120.0"/>
+												</PropertyList>
+											</Marker>
+										</ObjectList>
+									</ObjectLists>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Sprint Sound 2" ID="{F7FC205C-C843-43EB-A114-77ACD0F854EF}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="Swim Sprint" ID="{55F1E42B-CD9A-4D03-AFAC-9736F743AD79}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Swim Normal" ID="{2A7653B8-64FA-4B1C-884F-F539DD77F9E7}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Swim_Sprint" ID="{2304C44A-03AC-4792-A6CE-221B6E04FE97}"/>
+								<ItemList>
+									<ItemRef Name="Swim Sprint" ID="{55F1E42B-CD9A-4D03-AFAC-9736F743AD79}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Swim_Normal" ID="{897083AF-CDBB-46E1-AFE1-A3516771092C}"/>
+								<ItemList>
+									<ItemRef Name="Swim Normal" ID="{2A7653B8-64FA-4B1C-884F-F539DD77F9E7}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+				<MusicPlaylistContainer Name="LLevel 1 Music" ID="{59690A53-D914-4DC5-A1DD-7FA0F8F2FD22}" ShortID="490923963">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+						</Reference>
+						<Reference Name="PlaylistRoot">
+							<Custom>
+								<MusicPlaylistItem Name="" ID="{38C614D7-404B-4987-BF48-58416187D66A}" ShortID="902421770"/>
+							</Custom>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<Transition Name="Root" ID="{2A3C1522-6E65-4925-A8C1-B2D7222EF5B9}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList/>
+									<ChildrenList>
+										<Transition Name="Transition" ID="{38B4794A-3B7B-428C-AB38-796F8D533678}"/>
+									</ChildrenList>
+								</Transition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Segment Name="mus_temp_level_01" ID="{214E9FA2-E8C5-4431-9F21-EEDF5A09E7F7}" ShortID="423890244">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="80548.6666666667"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Track Name="mus_temp_level_01" ID="{22810D4C-3550-48A3-89F2-1FC74D060356}" ShortID="210231226">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{B9913182-5003-4B59-B737-DC98964612A9}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<ReferenceList/>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="mus_temp_level_01" ID="{215C8458-7AA3-447A-8B0E-23C503EE2FA1}">
+											<Language>SFX</Language>
+											<AudioFile>mus_temp_level_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="841446409"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{0B113921-6F58-46EA-BEA1-FF963195718B}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="mus_temp_level_01" ID="{76F25704-0A2D-43B4-B551-B934D849CF34}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="80548.6666666667"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="mus_temp_level_01" ID="{215C8458-7AA3-447A-8B0E-23C503EE2FA1}"/>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Cue Name="Entry Cue" ID="{C1320A6F-E0EA-49D9-B8BA-A961F929F099}"/>
+									<Cue Name="Exit Cue" ID="{C71B14BA-C9F6-4D6F-9D4B-F047D8B595FB}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="80548.6666666667"/>
+										</PropertyList>
+									</Cue>
+								</ObjectList>
+							</ObjectLists>
+						</Segment>
+					</ChildrenList>
+				</MusicPlaylistContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>
