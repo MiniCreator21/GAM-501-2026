@@ -15,6 +15,6 @@
   <Project Path="AK.Wwise.Unity.Logging.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
   <Project Path="Ak.Wwise.Api.WAAPI.csproj" />
-  <Project Path="AK.Wwise.Unity.Settings.Runtime.Mac.csproj" />
+  <Project Path="AK.Wwise.Unity.Settings.Runtime.Windows.csproj" />
   <Project Path="AK.Wwise.Unity.AddressableUpdater.csproj" />
 </Solution>

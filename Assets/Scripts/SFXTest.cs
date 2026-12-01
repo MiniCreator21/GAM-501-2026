@@ -26,7 +26,7 @@ public class SFXTest : MonoBehaviour
     void Start()
     {
         sprinting = false;
-        AkSoundEngine.SetSwitch("Player_Swim_Switch", "Player_Swim_Normal", player);
+        AkUnitySoundEngine.SetSwitch("Player_Swim_Switch", "Player_Swim_Normal", player);
         Player_Swim.Post(player);
         //Poison.Post(poison);
     }
@@ -37,10 +37,10 @@ public class SFXTest : MonoBehaviour
         switch (sprinting)
         {
             case true:
-                AkSoundEngine.SetSwitch("Player_Swim_Switch", "Player_Swim_Sprint", player);
+                AkUnitySoundEngine.SetSwitch("Player_Swim_Switch", "Player_Swim_Sprint", player);
             break;
             case false:
-                AkSoundEngine.SetSwitch("Player_Swim_Switch", "Player_Swim_Normal", player);
+                AkUnitySoundEngine.SetSwitch("Player_Swim_Switch", "Player_Swim_Normal", player);
             break;
         }
     }
