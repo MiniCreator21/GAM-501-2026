@@ -13,8 +13,23 @@ namespace AK
 {
     namespace EVENTS
     {
+        static const AkUniqueID AMBIENCE_OCEAN = 249784254U;
+        static const AkUniqueID AMBIENCE_POISON = 3943957268U;
+        static const AkUniqueID ANGLERFISH_ATTACK = 634619545U;
+        static const AkUniqueID BUTTON_PRESS = 2698747613U;
+        static const AkUniqueID COLLECT_FOODITEM = 3483037829U;
+        static const AkUniqueID COLLECT_HEALTHITEM = 798399019U;
+        static const AkUniqueID ENEMY_DETECTED_PLAYER = 2106797696U;
+        static const AkUniqueID MINE_EXPLODE = 3403979510U;
         static const AkUniqueID MUSIC_LEVELONE = 2240910551U;
+        static const AkUniqueID MUSIC_LEVELTWO = 2656952517U;
+        static const AkUniqueID MUSIC_MENU = 1598298728U;
+        static const AkUniqueID PLAYER_DEFEATED = 41810451U;
+        static const AkUniqueID PLAYER_HURT = 1068092414U;
+        static const AkUniqueID PLAYER_HURT_POISON = 1954010977U;
         static const AkUniqueID PLAYER_SWIM = 3395270329U;
+        static const AkUniqueID PLAYER_SWIM_SPRINTBURST = 483508802U;
+        static const AkUniqueID STARTBUTTON_PRESS = 1223406643U;
     } // namespace EVENTS
 
     namespace SWITCHES

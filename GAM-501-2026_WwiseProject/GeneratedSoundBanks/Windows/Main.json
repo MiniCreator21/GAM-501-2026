@@ -10,11 +10,171 @@
     "Type": "User",
     "GUID": "{C2D1C8D0-F76B-4D88-B778-0182D7F44A83}",
     "Language": "SFX",
-    "Hash": "{DA3FF931-762A-7451-05F2-2924D96E00CA}",
+    "Hash": "{EFD6A654-80A5-91DF-1A67-9D9474696FA1}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
     "Media": [
+     {
+      "Id": "45171683",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Micaelaneous Item\\Item Pickup 3.wav",
+      "CachePath": "9E/{9ED0D18D-C06E-11A3-C440-34ED23E0B1AF}.wem"
+     },
+     {
+      "Id": "104130045",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Swim Sprint Burst.wav",
+      "CachePath": "92/{92B3952B-AA9F-6B77-83CA-EB92F51BC833}.wem"
+     },
+     {
+      "Id": "246276170",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "mus_temp_menu.wav",
+      "CachePath": "2F/{2F553342-C583-19DB-3C59-58D21DF88A91}.wem"
+     },
+     {
+      "Id": "299263498",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Enemy Detected Player\\Enemy 4.wav",
+      "CachePath": "3A/{3A26B94C-C25C-E719-7998-17B553FB73C9}.wem"
+     },
+     {
+      "Id": "371588428",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Poison Damage.wav",
+      "CachePath": "B0/{B0ECA15E-63EA-5524-BB58-A57C9875F0BA}.wem"
+     },
+     {
+      "Id": "384112318",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "mus_level_02.wav",
+      "CachePath": "41/{412CE2A2-BB26-C4A3-1003-0D6DD0EDB60D}.wem"
+     },
+     {
+      "Id": "416676774",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Damage 1.wav",
+      "CachePath": "4B/{4BFE06ED-96DE-7F52-8B7F-5EFC1311AE0E}.wem"
+     },
+     {
+      "Id": "486857926",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Damage 3.wav",
+      "CachePath": "3F/{3F5934AC-D3D0-C52F-26CF-4A88C3B25D1F}.wem"
+     },
+     {
+      "Id": "523478990",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Micaelaneous Item\\Item Pickup 2.wav",
+      "CachePath": "90/{90A244D6-D81E-A879-B87C-4A13B4158CC3}.wem"
+     },
+     {
+      "Id": "578028065",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Micaelaneous Item\\Item Pickup.wav",
+      "CachePath": "1D/{1D48F8C7-045B-2CE0-8A35-F474DAF2C06D}.wem"
+     },
+     {
+      "Id": "612009514",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sea Mine Explosion\\SeaMine.wav",
+      "CachePath": "6C/{6C78963D-2BC1-197A-39F5-6F6EF30E8E67}.wem"
+     },
+     {
+      "Id": "628427494",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Poison Ambience.wav",
+      "CachePath": "87/{876A45A6-8DD2-8BF4-5EE1-FFBAA8C9A2E5}.wem"
+     },
+     {
+      "Id": "683958115",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Food Item\\Food.wav",
+      "CachePath": "40/{40061895-11DE-C004-ACCC-C129B597ADAE}.wem"
+     },
+     {
+      "Id": "687775522",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Start Button.wav",
+      "CachePath": "D2/{D28726A9-420E-3537-C1EE-0484EF3393CF}.wem"
+     },
+     {
+      "Id": "693721539",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Death 2.wav",
+      "CachePath": "24/{24F4D038-D391-B611-D4FC-71C33F2376C2}.wem"
+     },
+     {
+      "Id": "725432254",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Enemy Detected Player\\Enemy 1.wav",
+      "CachePath": "95/{956B291D-BAED-8D6C-70A4-3BB96F11E1A6}.wem"
+     },
+     {
+      "Id": "760112852",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Damage 4.wav",
+      "CachePath": "DD/{DDFA4842-B15A-DC78-E71C-3F5DFB717644}.wem"
+     },
+     {
+      "Id": "773940943",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Death 3.wav",
+      "CachePath": "0C/{0C643A2F-3107-B45F-F73D-525422AD11F5}.wem"
+     },
+     {
+      "Id": "798408477",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Enemy Detected Player\\Enemy 2.wav",
+      "CachePath": "E9/{E921152A-CA38-8EA3-E1DA-B893E27EB0C4}.wem"
+     },
+     {
+      "Id": "826834578",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Anglerfish Attack.wav",
+      "CachePath": "39/{394F978F-7D0C-CAFD-DD22-344065C64B52}.wem"
+     },
      {
       "Id": "841446409",
       "Language": "SFX",
@@ -24,12 +184,44 @@
       "CachePath": "C8/{C83D3A7B-D69F-2C9D-7620-B771C760AC45}.wem"
      },
      {
+      "Id": "877132009",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Damage 2.wav",
+      "CachePath": "75/{75258CE2-4600-D029-F498-9F4D87E73711}.wem"
+     },
+     {
       "Id": "928629718",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Sprint Sound 1.wav",
-      "CachePath": "56/{56872734-5E86-BD8A-7556-0CAE21F03210}.wem"
+      "CachePath": "3D/{3DF6A6E2-D687-A956-D493-52A80D2BEA14}.wem"
+     },
+     {
+      "Id": "939058832",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Death 1.wav",
+      "CachePath": "26/{26C9CBB5-E8EA-C0E2-E9E7-46D1789F0F65}.wem"
+     },
+     {
+      "Id": "979828875",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Enemy Detected Player\\Enemy 3.wav",
+      "CachePath": "87/{874C683F-018B-8761-5DA5-97E92B03C600}.wem"
+     },
+     {
+      "Id": "1038309380",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Food Item\\Food 2.wav",
+      "CachePath": "AC/{ACB1EAB6-9448-DC91-9DC5-AAB7B2980FB5}.wem"
      },
      {
       "Id": "1061118652",
@@ -41,6 +233,129 @@
      }
     ],
     "Events": [
+     {
+      "Id": "249784254",
+      "Name": "Ambience_Ocean",
+      "ObjectPath": "\\Events\\Default Work Unit\\Ambience_Ocean",
+      "GUID": "{A0F6F0EE-09BC-41B5-B608-27BA83E7E1F7}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "3943957268",
+      "Name": "Ambience_Poison",
+      "ObjectPath": "\\Events\\Default Work Unit\\Ambience_Poison",
+      "GUID": "{3C9AF7B9-63B6-47FE-A32A-8ED15747343A}",
+      "MaxAttenuation": "100",
+      "DurationType": "OneShot",
+      "DurationMin": "7.8461456",
+      "DurationMax": "7.8461456",
+      "MediaRefs": [
+       {
+        "Id": "628427494"
+       }
+      ]
+     },
+     {
+      "Id": "634619545",
+      "Name": "AnglerFish_Attack",
+      "ObjectPath": "\\Events\\Default Work Unit\\AnglerFish_Attack",
+      "GUID": "{F866ED06-9ACB-4457-8259-7FFCC2008CF1}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.3701875",
+      "DurationMax": "0.3701875",
+      "MediaRefs": [
+       {
+        "Id": "826834578"
+       }
+      ]
+     },
+     {
+      "Id": "2698747613",
+      "Name": "Button_Press",
+      "ObjectPath": "\\Events\\Default Work Unit\\Button_Press",
+      "GUID": "{A384560F-59AA-4DC5-A939-450B4F409C42}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.3373333",
+      "DurationMax": "1.3373333",
+      "MediaRefs": [
+       {
+        "Id": "45171683"
+       },
+       {
+        "Id": "523478990"
+       },
+       {
+        "Id": "578028065"
+       }
+      ]
+     },
+     {
+      "Id": "3483037829",
+      "Name": "Collect_FoodItem",
+      "ObjectPath": "\\Events\\Default Work Unit\\Collect_FoodItem",
+      "GUID": "{92F3DA2C-D7F7-42F1-9735-C3055B8FF735}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.7026668",
+      "DurationMax": "4.068",
+      "MediaRefs": [
+       {
+        "Id": "683958115"
+       },
+       {
+        "Id": "1038309380"
+       }
+      ]
+     },
+     {
+      "Id": "798399019",
+      "Name": "Collect_HealthItem",
+      "ObjectPath": "\\Events\\Default Work Unit\\Collect_HealthItem",
+      "GUID": "{DA1E17C5-5AF4-4DCF-9933-6D74DF3C51AC}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2106797696",
+      "Name": "Enemy_Detected_Player",
+      "ObjectPath": "\\Events\\Default Work Unit\\Enemy_Detected_Player",
+      "GUID": "{8350A532-1E38-4EF0-84F6-824C57884DC3}",
+      "DurationType": "OneShot",
+      "DurationMin": "5.4333334",
+      "DurationMax": "6.7986665",
+      "MediaRefs": [
+       {
+        "Id": "299263498"
+       },
+       {
+        "Id": "725432254"
+       },
+       {
+        "Id": "798408477"
+       },
+       {
+        "Id": "979828875"
+       }
+      ]
+     },
+     {
+      "Id": "3403979510",
+      "Name": "Mine_Explode",
+      "ObjectPath": "\\Events\\Default Work Unit\\Mine_Explode",
+      "GUID": "{A8B6F1CA-1FF3-4475-801B-DA899915B00E}",
+      "DurationType": "OneShot",
+      "DurationMin": "9.529333",
+      "DurationMax": "9.529333",
+      "MediaRefs": [
+       {
+        "Id": "612009514"
+       }
+      ]
+     },
      {
       "Id": "2240910551",
       "Name": "Music_LevelOne",
@@ -54,13 +369,92 @@
       ]
      },
      {
+      "Id": "2656952517",
+      "Name": "Music_LevelTwo",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_LevelTwo",
+      "GUID": "{E2D72F53-2C0A-4639-B833-723C6C6CC79E}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "384112318"
+       }
+      ]
+     },
+     {
+      "Id": "1598298728",
+      "Name": "Music_Menu",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_Menu",
+      "GUID": "{51DC0A16-BF13-4620-9A4A-26B1698AA9B5}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "246276170"
+       }
+      ]
+     },
+     {
+      "Id": "41810451",
+      "Name": "Player_Defeated",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player_Defeated",
+      "GUID": "{F6059CC3-BADA-4316-8727-1B0E6879E388}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.7026668",
+      "DurationMax": "5.4333334",
+      "MediaRefs": [
+       {
+        "Id": "693721539"
+       },
+       {
+        "Id": "773940943"
+       },
+       {
+        "Id": "939058832"
+       }
+      ]
+     },
+     {
+      "Id": "1068092414",
+      "Name": "Player_Hurt",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player_Hurt",
+      "GUID": "{C3F73B73-6F0D-4664-80D0-91137D511C9B}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.7026668",
+      "DurationMax": "2.7026668",
+      "MediaRefs": [
+       {
+        "Id": "416676774"
+       },
+       {
+        "Id": "486857926"
+       },
+       {
+        "Id": "760112852"
+       },
+       {
+        "Id": "877132009"
+       }
+      ]
+     },
+     {
+      "Id": "1954010977",
+      "Name": "Player_Hurt_Poison",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player_Hurt_Poison",
+      "GUID": "{AA0EC7C8-D54E-444E-BD7E-81D2A30ECCA8}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.9230833",
+      "DurationMax": "0.9230833",
+      "MediaRefs": [
+       {
+        "Id": "371588428"
+       }
+      ]
+     },
+     {
       "Id": "3395270329",
       "Name": "Player_Swim",
       "ObjectPath": "\\Events\\Default Work Unit\\Player_Swim",
       "GUID": "{F7FA509E-AABC-473F-9371-3938A2D25EF1}",
-      "DurationType": "Mixed",
-      "DurationMin": "4.03283",
-      "DurationMax": "Infinite",
+      "DurationType": "Infinite",
       "SwitchContainers": [
        {
         "SwitchValue": {
@@ -90,6 +484,34 @@
         ]
        }
       ]
+     },
+     {
+      "Id": "483508802",
+      "Name": "Player_Swim_SprintBurst",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player_Swim_SprintBurst",
+      "GUID": "{67BCF95C-3BF5-4174-A377-9D1868B9261B}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.4375",
+      "DurationMax": "2.4375",
+      "MediaRefs": [
+       {
+        "Id": "104130045"
+       }
+      ]
+     },
+     {
+      "Id": "1223406643",
+      "Name": "StartButton_Press",
+      "ObjectPath": "\\Events\\Default Work Unit\\StartButton_Press",
+      "GUID": "{6CC95431-1FAA-401B-8952-42EF6E845B00}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.10577",
+      "DurationMax": "1.10577",
+      "MediaRefs": [
+       {
+        "Id": "687775522"
+       }
+      ]
      }
     ],
     "SwitchGroups": [
@@ -116,6 +538,6 @@
     ]
    }
   ],
-  "FileHash": "{A13F3E4A-384F-B487-5D26-45470BC2E6F7}"
+  "FileHash": "{C5D73219-12A2-84F5-03C7-A2BD0F5019F3}"
  }
 }
