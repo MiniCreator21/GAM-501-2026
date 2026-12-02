@@ -33,6 +33,7 @@ public class Enemy : MonoBehaviour
     [SerializeField] private float eyeHeight = 0.2f;
     [SerializeField] private float eyeOffset = 0.6f;
     private Vector2 eyePosition = Vector2.zero;
+    private bool playerDetected = false;
     #endregion
 
     #region Patrol Variables 
@@ -46,6 +47,7 @@ public class Enemy : MonoBehaviour
     #endregion
 
     #region Dependencies 
+    private AudioManager audioManager;
     private Rigidbody2D rb;
     private Player player;
     #endregion
@@ -55,6 +57,7 @@ public class Enemy : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         player = GameObject.FindGameObjectWithTag("Player").GetComponent<Player>();
+        audioManager = GameObject.FindGameObjectWithTag("AudioManager").GetComponent<AudioManager>();
         eyePosition = Vector2.up * eyeHeight + Vector2.right * eyeOffset;
         StartPatrol();
     }
@@ -137,7 +140,12 @@ public class Enemy : MonoBehaviour
         if (hitToCheck == false) return false;
         if (hitToCheck.collider.CompareTag("Player"))
         {
-            //Debug.Log("Player detected");
+            if (!playerDetected) 
+            {
+                playerDetected = true;
+                audioManager.Enemy_Detected_Player_Trigger(gameObject);
+                //Debug.Log("Player detected");
+            }
             return true;
         }
         return false;

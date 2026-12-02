@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 9cb57bebe14323044bc20bf16fa4b8a7
+guid: 00eab95d3c1849145a44b70295df49a4
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2532829690419325676
-    second: Fishgame Playersprite_0
+      213: 7949743335710091936
+    second: CollectableItem_Shrimp_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -152,12 +152,12 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Fishgame Playersprite_0
+      name: CollectableItem_Shrimp_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 56
+        width: 28
         height: 28
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -167,8 +167,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4155ef9e0d499dcd0800000000000000
-      internalID: -2532829690419325676
+      spriteID: 0aa678cb179235e60800000000000000
+      internalID: 7949743335710091936
       vertices: []
       indices: 
       edges: []
@@ -187,7 +187,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Fishgame Playersprite_0: -2532829690419325676
+      CollectableItem_Shrimp_0: 7949743335710091936
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

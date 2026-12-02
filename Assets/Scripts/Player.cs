@@ -6,16 +6,11 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(Rigidbody2D))]
 public class Player : MonoBehaviour
 {
-    #region Dependencies 
-    private Camera mainCamera;
-    private Rigidbody2D rb;
-    private PlayerInputActions inputActions;
-    #endregion
-
     #region Health & Stamina Variables
     [Header ("Health & Stamina")]
     public float maxLives = 3f;
     public float lives = 3f;
+    private bool playerDefeated = false;
     public float maxStamina = 60f;
     [SerializeField] private float staminaRegenerationRate = 12f;
     [SerializeField] private float staminaMultiplier = 84f;
@@ -43,6 +38,14 @@ public class Player : MonoBehaviour
     [Header ("Collectable Items")]
     public ItemDefinition[] collectableItems;
     public int[] itemsCollected;
+    #endregion
+    
+    #region Dependencies 
+    [Header ("Dependencies")]
+    [SerializeField] private AudioManager audioManager;
+    private Camera mainCamera;
+    private Rigidbody2D rb;
+    private PlayerInputActions inputActions;
     #endregion
 
     #region Awake 
@@ -73,7 +76,12 @@ public class Player : MonoBehaviour
     void Update()
     {
         //Debug.Log(lives);
-        if (CheckForDeath()) Debug.Log("YOU DIED.");
+        if (!playerDefeated) if (CheckForDeath())
+        {
+            playerDefeated = true;
+            Debug.Log("YOU DIED.");
+            audioManager.Player_Defeated_Trigger();
+        }
     }
     
     void FixedUpdate()
@@ -91,7 +99,11 @@ public class Player : MonoBehaviour
         float newAngle = Mathf.MoveTowardsAngle(rb.rotation, mouseAngle, rotationSpeed * Time.fixedDeltaTime);
         rb.MoveRotation(newAngle);
 
-        if (stamina <= 0) StopSprint();
+        if (sprinting) if (stamina <= 0)
+        {
+            StopSprint();
+            audioManager.Player_Stamina_Empty_Trigger();
+        }
         float currentMaxSpeed = sprinting && stamina > 0 ? maxSpeed * sprintMultiplier : maxSpeed;
         float currentForce = sprinting && stamina > 0 ? swimForce * sprintForceMultiplier : swimForce; 
         
@@ -117,8 +129,16 @@ public class Player : MonoBehaviour
     {
         if (context.started)
         {
-            sprinting = true;
-            StartCoroutine(SprintBurst());
+            if (stamina <= 0.5f)
+            {
+                audioManager.Player_Stamina_Empty_Trigger();
+            }
+            else 
+            {
+                sprinting = true;
+                audioManager.Player_Swim_Switch_Trigger(sprinting);
+                StartCoroutine(SprintBurst());
+            }
         }
         else if (context.canceled)
         {
@@ -128,12 +148,14 @@ public class Player : MonoBehaviour
     private void StopSprint()
     {
         sprinting = false; 
+        audioManager.Player_Swim_Switch_Trigger(sprinting);
         StartStaminaRegeneration();
     }
     
     private IEnumerator SprintBurst()
     {
         sprintBurst = true;
+        audioManager.Player_Swim_SprintBurst_Trigger();
         yield return new WaitForSeconds(0.25f);
         sprintBurst = false;
     }
@@ -171,11 +193,13 @@ public class Player : MonoBehaviour
     #endregion
 
     #region Health
-    public void Damage(float amount)
+    public void Damage(float amount, GameObject attacker)
     {
         lives -= amount;
         lives = Mathf.Round(lives * 100f) / 100f;
         lives = Mathf.Clamp(lives, 0f, maxLives);
+        if (attacker.name.Contains("Poison")) audioManager.Player_Hurt_Poison_Trigger();
+        else audioManager.Player_Hurt_Trigger();
     }
     public void Heal(float amount)
     {
@@ -214,7 +238,8 @@ public class Player : MonoBehaviour
                 {
                     itemsCollected[i] += 1;
                     Destroy(collision.gameObject);
-                    Debug.Log("Collected item: " + collision.name);
+                    audioManager.Collect_FoodItem_Trigger();
+                    //Debug.Log("Collected item: " + collision.name);
                 }
             }
         }
