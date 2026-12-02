@@ -1,0 +1,1395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}" SchemaVersion="139">
+	<Containers>
+		<WorkUnit Name="Default Work Unit" ID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}" PersistMode="Standalone">
+			<ChildrenList>
+				<MusicPlaylistContainer Name="Level 1 Music" ID="{59690A53-D914-4DC5-A1DD-7FA0F8F2FD22}" ShortID="490923963">
+					<PropertyList>
+						<Property Name="Tempo" Type="Real64" Value="102"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+						</Reference>
+						<Reference Name="PlaylistRoot">
+							<Custom>
+								<MusicPlaylistItem Name="" ID="{38C614D7-404B-4987-BF48-58416187D66A}" ShortID="902421770">
+									<PropertyList>
+										<Property Name="LoopCount" Type="int16" Value="0"/>
+									</PropertyList>
+									<ChildrenList>
+										<MusicPlaylistItem Name="" ID="{1A0A6459-7BCF-4235-9F0C-EC03FB48F93E}" ShortID="171644310">
+											<PropertyList>
+												<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Segment">
+													<ObjectRef Name="mus_temp_level_01" ID="{214E9FA2-E8C5-4431-9F21-EEDF5A09E7F7}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+												</Reference>
+											</ReferenceList>
+										</MusicPlaylistItem>
+									</ChildrenList>
+								</MusicPlaylistItem>
+							</Custom>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<Transition Name="Root" ID="{2A3C1522-6E65-4925-A8C1-B2D7222EF5B9}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList/>
+									<ChildrenList>
+										<Transition Name="Transition" ID="{38B4794A-3B7B-428C-AB38-796F8D533678}"/>
+									</ChildrenList>
+								</Transition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Segment Name="mus_temp_level_01" ID="{214E9FA2-E8C5-4431-9F21-EEDF5A09E7F7}" ShortID="423890244">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="119117.647058824"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Track Name="mus_temp_level_01" ID="{22810D4C-3550-48A3-89F2-1FC74D060356}" ShortID="210231226">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{B9913182-5003-4B59-B737-DC98964612A9}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<ReferenceList/>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="mus_temp_level_01" ID="{215C8458-7AA3-447A-8B0E-23C503EE2FA1}">
+											<Language>SFX</Language>
+											<AudioFile>mus_temp_level_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="841446409"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{0B113921-6F58-46EA-BEA1-FF963195718B}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="mus_temp_level_01" ID="{76F25704-0A2D-43B4-B551-B934D849CF34}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="72058.8235294117"/>
+																<Property Name="FadeInDuration" Type="Real64" Value="7717.53854518836"/>
+																<Property Name="FadeOutDuration" Type="Real64" Value="2736.1904851681"/>
+															</PropertyList>
+															<AudioSourceRef Name="mus_temp_level_01" ID="{215C8458-7AA3-447A-8B0E-23C503EE2FA1}"/>
+															<PropertyCurveList>
+																<PropertyCurve PropertyName="Highpass">
+																	<Curve Name="" ID="{52DD839D-A257-46B9-B5BA-4FAE6BC60D0B}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>72.05882</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+																<PropertyCurve PropertyName="Lowpass">
+																	<Curve Name="" ID="{39D38762-6278-4F02-918F-71C1CE3770C6}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>72.05882</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+																<PropertyCurve PropertyName="Volume">
+																	<Curve Name="" ID="{566A01E3-0B6A-4A62-9A10-8C03F482206F}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>72.05882</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+															</PropertyCurveList>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Cue Name="Entry Cue" ID="{C1320A6F-E0EA-49D9-B8BA-A961F929F099}"/>
+									<Cue Name="Exit Cue" ID="{C71B14BA-C9F6-4D6F-9D4B-F047D8B595FB}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="68929.4667315236"/>
+										</PropertyList>
+									</Cue>
+								</ObjectList>
+							</ObjectLists>
+						</Segment>
+					</ChildrenList>
+				</MusicPlaylistContainer>
+				<RandomSequenceContainer Name="Enemy Detected Player" ID="{079F0B3E-1C13-4B6E-8048-F79BC71D8B1F}" ShortID="739872194">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Enemy 1" ID="{68FADA3D-65C6-4EB7-8745-C8166B638661}" ShortID="446982078">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy 1" ID="{E125244D-D154-4E97-AC93-2269A0B2E887}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy Detected Player\Enemy 1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="725432254"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy 1" ID="{E125244D-D154-4E97-AC93-2269A0B2E887}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy 2" ID="{4F24D85E-F9BA-4F09-82A7-8D4FC3F2FCCB}" ShortID="626072529">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy 2" ID="{6B1E00C3-7DD1-4A23-A03A-2F75433527F2}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy Detected Player\Enemy 2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="798408477"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy 2" ID="{6B1E00C3-7DD1-4A23-A03A-2F75433527F2}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy 3" ID="{B03901DC-A7A6-45AF-A40F-7F3F5B4DF4A3}" ShortID="395605923">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy 3" ID="{5BCE5E77-C094-4B2E-AB12-6D7555AC6B24}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy Detected Player\Enemy 3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="979828875"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy 3" ID="{5BCE5E77-C094-4B2E-AB12-6D7555AC6B24}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy 4" ID="{ED9DAA71-116E-434F-8913-770C9C6E8DE9}" ShortID="744613974">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy 4" ID="{EE13DD65-FC82-4AAB-B8F5-36715282B859}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy Detected Player\Enemy 4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="299263498"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy 4" ID="{EE13DD65-FC82-4AAB-B8F5-36715282B859}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="UI Button Click" ID="{96520437-7FED-42A3-B9C7-7F2B8699C680}" ShortID="875492741">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Button Click 2" ID="{C0D90079-0F2B-4AFE-8890-402379084297}" ShortID="811852473">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Item Pickup 2" ID="{AB76422D-0F83-413D-A77F-140077E5EA89}">
+									<Language>SFX</Language>
+									<AudioFile>Micaelaneous Item\Item Pickup 2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="523478990"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Item Pickup 2" ID="{AB76422D-0F83-413D-A77F-140077E5EA89}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Button Click 3" ID="{8CB1DE9D-759D-42F6-BBD4-41352189BB14}" ShortID="479720081">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Item Pickup 3" ID="{12D447E4-ED25-45A8-9D8A-548A097CDA18}">
+									<Language>SFX</Language>
+									<AudioFile>Micaelaneous Item\Item Pickup 3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="45171683"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Item Pickup 3" ID="{12D447E4-ED25-45A8-9D8A-548A097CDA18}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Button Click 1" ID="{6ECB78ED-3E1D-43B1-B47B-53EF983B3DFC}" ShortID="143333488">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Item Pickup" ID="{BAF2E412-5861-49B2-B5C5-8D5AF9417F66}">
+									<Language>SFX</Language>
+									<AudioFile>Micaelaneous Item\Item Pickup.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="578028065"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Item Pickup" ID="{BAF2E412-5861-49B2-B5C5-8D5AF9417F66}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<Folder Name="Sea Mine Explosion" ID="{69D5ACE7-02B9-4E15-8E4B-51299D612730}" ShortID="416710493">
+					<ChildrenList>
+						<Sound Name="SeaMine" ID="{8F025000-DA4B-4085-955E-7D49553E8EF6}" ShortID="154597560">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SeaMine" ID="{75C68355-2D79-4061-9581-3B1FD12CE256}">
+									<Language>SFX</Language>
+									<AudioFile>Sea Mine Explosion\SeaMine.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="612009514"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SeaMine" ID="{75C68355-2D79-4061-9581-3B1FD12CE256}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Ambience" ID="{D74AD9C4-94E9-44D8-B950-21074F6DDACE}" ShortID="72852124">
+					<ChildrenList>
+						<Sound Name="Water Ambience" ID="{8B246DA2-4099-4BA4-892F-702A77A557CB}" ShortID="855486433">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Water Ambience" ID="{6EACE2CE-5056-4B13-8248-9FAE0424BEF3}">
+									<Language>SFX</Language>
+									<AudioFile>Water Ambience\Water Ambience.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1033987365"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Water Ambience" ID="{6EACE2CE-5056-4B13-8248-9FAE0424BEF3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Poison Ambience" ID="{ECCC7B09-47F5-4FC1-BC70-01685CD4ECFD}" ShortID="720871013">
+							<PropertyList>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>21</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>11</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Poison Attenuation" ID="{9D516965-7687-437B-ABB9-5339C808B724}" WorkUnitID="{17AF19D4-285A-4B71-B90A-8EEBAE819129}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Poison Ambience" ID="{F9D9AA03-529B-4F31-89E6-FEA7270144DC}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0.06616"/>
+										<Property Name="LoopEnd" Type="Real64" Value="7.55504"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Poison Ambience.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="628427494"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Poison Ambience" ID="{F9D9AA03-529B-4F31-89E6-FEA7270144DC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Player Damage (All Types)" ID="{817466C9-7946-44E3-9387-DBF2AB33E09D}" ShortID="372307078">
+					<ChildrenList>
+						<RandomSequenceContainer Name="Player Damaged" ID="{34ED59AF-A8F6-4EEA-B466-41F7E137D47C}" ShortID="203042079">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Damage 1" ID="{3306A1EB-BDEC-41A7-A516-E40416B992B0}" ShortID="935213866">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Damage 1" ID="{F9AA7C63-B00C-4FC0-9F65-7296A56C0E65}">
+											<Language>SFX</Language>
+											<AudioFile>Damage 1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="416676774"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Damage 1" ID="{F9AA7C63-B00C-4FC0-9F65-7296A56C0E65}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Damage 2" ID="{C0DAD9EB-5FD5-40D4-8BEC-5668C86A2FB7}" ShortID="146722783">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Damage 2" ID="{834B6870-4876-424F-BDB1-59EBE6C46165}">
+											<Language>SFX</Language>
+											<AudioFile>Damage 2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="877132009"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Damage 2" ID="{834B6870-4876-424F-BDB1-59EBE6C46165}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Damage 3" ID="{7D5AC4F6-B9F1-4444-9D66-CDE71DCD459B}" ShortID="433362495">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Damage 3" ID="{DF5DC709-F880-45A4-A3C3-3C92FB3C95B6}">
+											<Language>SFX</Language>
+											<AudioFile>Damage 3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="486857926"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Damage 3" ID="{DF5DC709-F880-45A4-A3C3-3C92FB3C95B6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Damage 4" ID="{DAD59B61-9AB0-4053-8AE3-6A0EADA8932E}" ShortID="485003258">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Damage 4" ID="{094D52EB-10A8-48F7-8FF4-002655EB56D9}">
+											<Language>SFX</Language>
+											<AudioFile>Damage 4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="760112852"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Damage 4" ID="{094D52EB-10A8-48F7-8FF4-002655EB56D9}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<Sound Name="Poison Damage" ID="{C146EBDD-4F68-4C04-B5B2-34F4EFABEEF8}" ShortID="789657691">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Poison Damage" ID="{F454C547-FBEB-4758-91D2-31D6BBE85E7A}">
+									<Language>SFX</Language>
+									<AudioFile>Poison Damage.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="371588428"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Poison Damage" ID="{F454C547-FBEB-4758-91D2-31D6BBE85E7A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Player Swimming" ID="{7067083F-7E76-46F5-A455-9ED6BA2AA106}" ShortID="879541449">
+					<ChildrenList>
+						<SwitchContainer Name="Swimming Switch" ID="{698DA3FE-781A-4776-A2F0-406CD12914F2}" ShortID="338358734">
+							<PropertyList>
+								<Property Name="SwitchBehavior" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="DefaultSwitchOrState">
+									<ObjectRef Name="Player_Swim_Normal" ID="{897083AF-CDBB-46E1-AFE1-A3516771092C}" WorkUnitID="{A332FC6E-563B-4386-AA0D-38909FB54EA8}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+								<Reference Name="SwitchGroupOrStateGroup">
+									<ObjectRef Name="Player_Swim_Switch" ID="{D49B74F1-B56A-4287-A76A-9D35143584D9}" WorkUnitID="{A332FC6E-563B-4386-AA0D-38909FB54EA8}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Swim Normal" ID="{2A7653B8-64FA-4B1C-884F-F539DD77F9E7}" ShortID="911926236">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>64</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Sprint Sound 1" ID="{00DEDD07-FE1A-4A28-9623-DBF51055677A}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.2208"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.24403"/>
+												<Property Name="LoopEnd" Type="Real64" Value="2.48878"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.3248"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.59197"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Sprint Sound 1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="928629718"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Sprint Sound 1" ID="{00DEDD07-FE1A-4A28-9623-DBF51055677A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Swim Sprint" ID="{55F1E42B-CD9A-4D03-AFAC-9736F743AD79}" ShortID="695975169">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Sprint Sound 2" ID="{F7FC205C-C843-43EB-A114-77ACD0F854EF}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
+												<Property Name="MarkerInputMode" Type="int16" Value="2"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="4.03283"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Sprint Sound 2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1061118652"/>
+											</MediaIDList>
+											<ObjectLists>
+												<ObjectList Name="Markers">
+													<Marker Name="" ID="{B90648A9-F42F-4E1B-BB73-F6B952BD5816}">
+														<PropertyList>
+															<Property Name="Label" Type="string" Value="Tempo: 120.0"/>
+														</PropertyList>
+													</Marker>
+												</ObjectList>
+											</ObjectLists>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Sprint Sound 2" ID="{F7FC205C-C843-43EB-A114-77ACD0F854EF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<GroupingInfo>
+								<GroupingBehaviorList>
+									<GroupingBehavior>
+										<ItemRef Name="Swim Sprint" ID="{55F1E42B-CD9A-4D03-AFAC-9736F743AD79}"/>
+										<PropertyList>
+											<Property Name="ContinuePlay" Type="bool" Value="True"/>
+										</PropertyList>
+									</GroupingBehavior>
+									<GroupingBehavior>
+										<ItemRef Name="Swim Normal" ID="{2A7653B8-64FA-4B1C-884F-F539DD77F9E7}"/>
+										<PropertyList>
+											<Property Name="ContinuePlay" Type="bool" Value="True"/>
+										</PropertyList>
+									</GroupingBehavior>
+								</GroupingBehaviorList>
+								<GroupingList>
+									<Grouping>
+										<SwitchRef Name="Player_Swim_Sprint" ID="{2304C44A-03AC-4792-A6CE-221B6E04FE97}"/>
+										<ItemList>
+											<ItemRef Name="Swim Sprint" ID="{55F1E42B-CD9A-4D03-AFAC-9736F743AD79}"/>
+										</ItemList>
+									</Grouping>
+									<Grouping>
+										<SwitchRef Name="Player_Swim_Normal" ID="{897083AF-CDBB-46E1-AFE1-A3516771092C}"/>
+										<ItemList>
+											<ItemRef Name="Swim Normal" ID="{2A7653B8-64FA-4B1C-884F-F539DD77F9E7}"/>
+										</ItemList>
+									</Grouping>
+								</GroupingList>
+							</GroupingInfo>
+						</SwitchContainer>
+						<Sound Name="Swim Sprint Burst" ID="{682AEAD5-98F0-4BA5-9349-EFA04B47CA82}" ShortID="1041761703">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Swim Sprint Burst" ID="{D48A6C63-C202-4D21-B5E0-0690671DF2F3}">
+									<Language>SFX</Language>
+									<AudioFile>Swim Sprint Burst.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="104130045"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Swim Sprint Burst" ID="{D48A6C63-C202-4D21-B5E0-0690671DF2F3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Items" ID="{EC3E6721-466F-4EB8-BF8D-6F9BAFB7319E}" ShortID="147697907">
+					<ChildrenList>
+						<RandomSequenceContainer Name="Food Item" ID="{0FC48A8A-BC30-4425-B213-7477D93AB656}" ShortID="329304609">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Food 2" ID="{CBCA1176-3D58-4451-BE9F-F11BD50CC06A}" ShortID="718337241">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Food 2" ID="{0E318647-99A0-421D-B5EA-95A461BA77D1}">
+											<Language>SFX</Language>
+											<AudioFile>Food Item\Food 2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1038309380"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Food 2" ID="{0E318647-99A0-421D-B5EA-95A461BA77D1}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Food" ID="{13E22884-19F1-4FB5-85D3-400EF505CF0D}" ShortID="475198052">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Food" ID="{D7F2B76A-C2C8-443B-8E60-F4C95BF5E41E}">
+											<Language>SFX</Language>
+											<AudioFile>Food Item\Food.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="683958115"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Food" ID="{D7F2B76A-C2C8-443B-8E60-F4C95BF5E41E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Health Item" ID="{4205A2BF-8F0E-4F0C-8ADE-02A39C52CBF6}" ShortID="740797154">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Health Pickup 1" ID="{E5802250-B423-483A-A3DF-784F1A42D863}" ShortID="883240126">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Health Pickup 1" ID="{3AF1B663-8C89-42F4-9AA5-4D7392CF51DA}">
+											<Language>SFX</Language>
+											<AudioFile>Health Item\Health Pickup 1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="242499506"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Health Pickup 1" ID="{3AF1B663-8C89-42F4-9AA5-4D7392CF51DA}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Health Pickup 2" ID="{DDA915A0-70C0-4D2E-8F23-981AA25F478D}" ShortID="142871832">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Health Pickup 2" ID="{6C5CE8E3-FC00-42B8-9BA9-DE0412ABA53B}">
+											<Language>SFX</Language>
+											<AudioFile>Health Item\Health Pickup 2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="598983605"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Health Pickup 2" ID="{6C5CE8E3-FC00-42B8-9BA9-DE0412ABA53B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Health Pickup 3" ID="{A68936E0-5FB8-4D3C-9305-87157D7003FE}" ShortID="280275986">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Health Pickup 3" ID="{7C87D004-B575-4775-9E0C-F4FDE643C6A0}">
+											<Language>SFX</Language>
+											<AudioFile>Health Item\Health Pickup 3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="17494125"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Health Pickup 3" ID="{7C87D004-B575-4775-9E0C-F4FDE643C6A0}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Health Pickup 4" ID="{E0569BDB-E579-46E9-9ECA-23F8435B49C7}" ShortID="798681111">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Health Pickup 4" ID="{A1CB41D1-B514-47DB-A6F8-ACF2B06DB717}">
+											<Language>SFX</Language>
+											<AudioFile>Health Item\Health Pickup 4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="745472495"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Health Pickup 4" ID="{A1CB41D1-B514-47DB-A6F8-ACF2B06DB717}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+				</Folder>
+				<Sound Name="Start Button" ID="{7577A64B-FCDF-4C72-A9DA-B927BCA2201F}" ShortID="699219254">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Start Button" ID="{1314584B-A051-4CF8-AEA8-13F133655437}">
+							<PropertyList>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+								<Property Name="TrimEnd" Type="Real64" Value="1.10577"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>Start Button.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="687775522"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Start Button" ID="{1314584B-A051-4CF8-AEA8-13F133655437}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<RandomSequenceContainer Name="Player Death" ID="{28DBC59E-8356-432E-866C-7ABEE85D2CE3}" ShortID="280004226">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Death 2" ID="{9A192499-9BEE-40D4-8B07-9091751DE55F}" ShortID="727489844">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Death 2" ID="{ADE49765-69CE-4158-B6E7-67F333EAA705}">
+									<Language>SFX</Language>
+									<AudioFile>Death 2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="693721539"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Death 2" ID="{ADE49765-69CE-4158-B6E7-67F333EAA705}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Death 1" ID="{61A5B8C4-CCEC-4204-A2C6-0EBC7B1CD80B}" ShortID="492440249">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Death 1" ID="{97EF1CCE-EA6B-4EAB-A0F8-61A10B100E6A}">
+									<Language>SFX</Language>
+									<AudioFile>Death 1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="939058832"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Death 1" ID="{97EF1CCE-EA6B-4EAB-A0F8-61A10B100E6A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Death 3" ID="{B47FBAED-695F-4957-BBED-5C569436B1D9}" ShortID="341045119">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Death 3" ID="{591FF2B0-6EE0-482C-8E52-6DEC0BF1A884}">
+									<Language>SFX</Language>
+									<AudioFile>Death 3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="773940943"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Death 3" ID="{591FF2B0-6EE0-482C-8E52-6DEC0BF1A884}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<Sound Name="Anglerfish Attack" ID="{8E506C9E-50F7-4022-9466-1FD1784438B7}" ShortID="1042194373">
+					<PropertyList>
+						<Property Name="Lowpass" Type="int16">
+							<ValueList>
+								<Value>48</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Anglerfish Attack" ID="{553F8E5B-0450-4643-AE97-F06599F53BC8}">
+							<Language>SFX</Language>
+							<AudioFile>Anglerfish Attack.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="826834578"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Anglerfish Attack" ID="{553F8E5B-0450-4643-AE97-F06599F53BC8}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<MusicPlaylistContainer Name="Level 2 Music" ID="{EFE53CF2-C016-4E21-BB78-810570C30FCF}" ShortID="629584356">
+					<PropertyList>
+						<Property Name="Tempo" Type="Real64" Value="150"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+						</Reference>
+						<Reference Name="PlaylistRoot">
+							<Custom>
+								<MusicPlaylistItem Name="" ID="{82049DBD-B8CD-4A20-8DFE-89EEA1684A9E}" ShortID="442299856">
+									<ChildrenList>
+										<MusicPlaylistItem Name="" ID="{A9BB5071-2550-4313-B162-6DE0929E6A45}" ShortID="1033107350">
+											<PropertyList>
+												<Property Name="LoopCount" Type="int16" Value="0"/>
+												<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Segment">
+													<ObjectRef Name="mus_level_02" ID="{9DDA19DF-17AF-4304-9423-969B9302ECD0}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+												</Reference>
+											</ReferenceList>
+										</MusicPlaylistItem>
+									</ChildrenList>
+								</MusicPlaylistItem>
+							</Custom>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<Transition Name="Root" ID="{758E9261-D4F2-4B29-A20F-4D383E71E9AC}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList/>
+									<ChildrenList>
+										<Transition Name="Transition" ID="{E9FBE512-F580-431F-BD28-8DF3EDC2E74A}"/>
+									</ChildrenList>
+								</Transition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Segment Name="mus_level_02" ID="{9DDA19DF-17AF-4304-9423-969B9302ECD0}" ShortID="616199878">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="108951.232055496"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Track Name="mus_level_02" ID="{D13D7061-8490-4B19-A888-5378F39BF9CB}" ShortID="100276095">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{8D8B42D4-8A03-47D4-A35C-FA07CF24F2F2}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<ReferenceList/>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="mus_level_02" ID="{7A7F52B1-EC17-45AB-A2E0-307F7F8AACD3}">
+											<Language>SFX</Language>
+											<AudioFile>mus_level_02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="384112318"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{60805ACC-1955-40AB-ABD6-3D5FB4C46487}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="mus_level_02" ID="{F480BF63-7B42-4C15-B993-9BEA24861ED4}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="108951.232055496"/>
+																<Property Name="FadeOutDuration" Type="Real64" Value="4747.05490670045"/>
+															</PropertyList>
+															<AudioSourceRef Name="mus_level_02" ID="{7A7F52B1-EC17-45AB-A2E0-307F7F8AACD3}"/>
+															<PropertyCurveList>
+																<PropertyCurve PropertyName="Highpass">
+																	<Curve Name="" ID="{4E85EEB0-1713-48E9-9B58-4D9F0630F2A5}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>108.95123</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+																<PropertyCurve PropertyName="Lowpass">
+																	<Curve Name="" ID="{776EA656-353E-46C3-829B-2EF12DE0CBE1}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>108.95123</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+																<PropertyCurve PropertyName="Volume">
+																	<Curve Name="" ID="{3E4AD31C-C05E-42C6-9F29-C3E353CAD59F}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>108.95123</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+															</PropertyCurveList>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Cue Name="Entry Cue" ID="{DA0DE0F1-9063-42C6-9D17-11FDE61F04EC}">
+										<PropertyList>
+											<Property Name="TimeMs" Type="Real64" Value="59248.3924079087"/>
+										</PropertyList>
+									</Cue>
+									<Cue Name="Exit Cue" ID="{9C7BF229-2816-4983-83B1-93627CCD2A58}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="104029.931985795"/>
+										</PropertyList>
+									</Cue>
+								</ObjectList>
+							</ObjectLists>
+						</Segment>
+					</ChildrenList>
+				</MusicPlaylistContainer>
+				<MusicPlaylistContainer Name="Menu Music" ID="{8B77F4F4-0A8F-4C91-A4FC-1730C2C7F0CB}" ShortID="73460221">
+					<PropertyList>
+						<Property Name="Tempo" Type="Real64" Value="110"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+						</Reference>
+						<Reference Name="PlaylistRoot">
+							<Custom>
+								<MusicPlaylistItem Name="" ID="{1723FC38-C5DD-4243-BA9A-695A668DE0EF}" ShortID="663515994">
+									<ChildrenList>
+										<MusicPlaylistItem Name="" ID="{B3D7AD57-33E4-4551-B0A4-F3EFCF2E7C86}" ShortID="609103966">
+											<PropertyList>
+												<Property Name="LoopCount" Type="int16" Value="0"/>
+												<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Segment">
+													<ObjectRef Name="mus_temp_menu" ID="{5CA003EF-58F5-4161-A2D6-E99E76683364}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+												</Reference>
+											</ReferenceList>
+										</MusicPlaylistItem>
+									</ChildrenList>
+								</MusicPlaylistItem>
+							</Custom>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<Transition Name="Root" ID="{FD647A79-B3FB-4FB7-9C7F-5DD16C1A0C0F}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList/>
+									<ChildrenList>
+										<Transition Name="Transition" ID="{4EF503D8-7C5F-4AA6-B114-29D123B451DF}"/>
+									</ChildrenList>
+								</Transition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Segment Name="mus_temp_menu" ID="{5CA003EF-58F5-4161-A2D6-E99E76683364}" ShortID="808526546">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="74448.7668687173"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Track Name="mus_temp_menu" ID="{136CB6CE-582E-4564-AECA-CB01B6BE405E}" ShortID="616966785">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{0B18073C-B6E9-4243-975D-E17A5D27B1B3}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<ReferenceList/>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="mus_temp_menu" ID="{BB1572E6-1E66-401A-9993-ED884187D0A1}">
+											<Language>SFX</Language>
+											<AudioFile>mus_temp_menu.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="246276170"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{31FD8033-C881-446A-A669-7B065A7C3E72}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="mus_temp_menu" ID="{993B1E1B-3F71-405F-8B3C-3E4501C6E7F2}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="73916.2213344229"/>
+																<Property Name="FadeOutDuration" Type="Real64" Value="1879.80894470954"/>
+															</PropertyList>
+															<AudioSourceRef Name="mus_temp_menu" ID="{BB1572E6-1E66-401A-9993-ED884187D0A1}"/>
+															<PropertyCurveList>
+																<PropertyCurve PropertyName="Highpass">
+																	<Curve Name="" ID="{CB34CD99-AC2C-42D7-8338-E873C07554F8}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>73.91622</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+																<PropertyCurve PropertyName="Lowpass">
+																	<Curve Name="" ID="{0640CE7D-F1E7-4CAD-B918-6D9401C3F0C1}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>73.91622</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+																<PropertyCurve PropertyName="Volume">
+																	<Curve Name="" ID="{7ACBABBE-AA53-4BA3-8FEE-5FA30E6E708E}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>73.91622</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+															</PropertyCurveList>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Cue Name="Entry Cue" ID="{01D9DD79-31DC-431E-8CD3-5E638B5D602B}">
+										<PropertyList>
+											<Property Name="TimeMs" Type="Real64" Value="10909.0909090909"/>
+										</PropertyList>
+									</Cue>
+									<Cue Name="Exit Cue" ID="{FFA8364C-1523-479D-96F2-B92A0D863FA9}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="72000"/>
+										</PropertyList>
+									</Cue>
+								</ObjectList>
+							</ObjectLists>
+						</Segment>
+					</ChildrenList>
+				</MusicPlaylistContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{01260581-01D4-4A41-93C8-23AC055DF77A}" SchemaVersion="139">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{01260581-01D4-4A41-93C8-23AC055DF77A}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="Main" ID="{C2D1C8D0-F76B-4D88-B778-0182D7F44A83}">
+					<ObjectInclusionList>
+						<ObjectRef Name="StartButton_Press" ID="{6CC95431-1FAA-401B-8952-42EF6E845B00}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Player_Swim_SprintBurst" ID="{67BCF95C-3BF5-4174-A377-9D1868B9261B}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Ambience_Ocean" ID="{A0F6F0EE-09BC-41B5-B608-27BA83E7E1F7}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Collect_FoodItem" ID="{92F3DA2C-D7F7-42F1-9735-C3055B8FF735}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Player_Defeated" ID="{F6059CC3-BADA-4316-8727-1B0E6879E388}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Player_Hurt_Poison" ID="{AA0EC7C8-D54E-444E-BD7E-81D2A30ECCA8}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="AnglerFish_Attack" ID="{F866ED06-9ACB-4457-8259-7FFCC2008CF1}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Mine_Explode" ID="{A8B6F1CA-1FF3-4475-801B-DA899915B00E}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Music_Menu" ID="{51DC0A16-BF13-4620-9A4A-26B1698AA9B5}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Music_LevelTwo" ID="{E2D72F53-2C0A-4639-B833-723C6C6CC79E}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Player_Hurt" ID="{C3F73B73-6F0D-4664-80D0-91137D511C9B}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Player_Swim" ID="{F7FA509E-AABC-473F-9371-3938A2D25EF1}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Ambience_Poison" ID="{3C9AF7B9-63B6-47FE-A32A-8ED15747343A}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Button_Press" ID="{A384560F-59AA-4DC5-A939-450B4F409C42}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Collect_HealthItem" ID="{DA1E17C5-5AF4-4DCF-9933-6D74DF3C51AC}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Music_LevelOne" ID="{B649404C-CB15-4E73-AA3C-04DAE09D51AD}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Enemy_Detected_Player" ID="{8350A532-1E38-4EF0-84F6-824C57884DC3}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

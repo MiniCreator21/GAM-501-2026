@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" SchemaVersion="139">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Player_Swim" ID="{F7FA509E-AABC-473F-9371-3938A2D25EF1}">
+					<ChildrenList>
+						<Action Name="" ID="{4D8C8B62-D8F8-45E2-AA5C-680837008B04}" ShortID="729967962">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Swimming Switch" ID="{698DA3FE-781A-4776-A2F0-406CD12914F2}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Music_LevelOne" ID="{B649404C-CB15-4E73-AA3C-04DAE09D51AD}">
+					<ChildrenList>
+						<Action Name="" ID="{6A728B68-DFFD-443D-A873-C7368754C71D}" ShortID="499376566">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Level 1 Music" ID="{59690A53-D914-4DC5-A1DD-7FA0F8F2FD22}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Player_Swim_SprintBurst" ID="{67BCF95C-3BF5-4174-A377-9D1868B9261B}">
+					<ChildrenList>
+						<Action Name="" ID="{C70CF3C8-EF6D-4674-97ED-4BC59400B335}" ShortID="248813539">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Swim Sprint Burst" ID="{682AEAD5-98F0-4BA5-9349-EFA04B47CA82}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Enemy_Detected_Player" ID="{8350A532-1E38-4EF0-84F6-824C57884DC3}">
+					<ChildrenList>
+						<Action Name="" ID="{0BE2B832-3556-4F8D-AA93-B25AAF644733}" ShortID="467373653">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Enemy Detected Player" ID="{079F0B3E-1C13-4B6E-8048-F79BC71D8B1F}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Player_Defeated" ID="{F6059CC3-BADA-4316-8727-1B0E6879E388}">
+					<ChildrenList>
+						<Action Name="" ID="{706710C3-0BC6-41AB-8D58-39950F2A0CE0}" ShortID="377334334">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Player Death" ID="{28DBC59E-8356-432E-866C-7ABEE85D2CE3}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Button_Press" ID="{A384560F-59AA-4DC5-A939-450B4F409C42}">
+					<ChildrenList>
+						<Action Name="" ID="{4E2EA2E3-89E8-4D01-8AAD-C27DB4E44C9D}" ShortID="824576008">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="UI Button Click" ID="{96520437-7FED-42A3-B9C7-7F2B8699C680}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="StartButton_Press" ID="{6CC95431-1FAA-401B-8952-42EF6E845B00}">
+					<ChildrenList>
+						<Action Name="" ID="{194BF578-3FB0-4A4E-AE44-712C9575DFD5}" ShortID="757194438">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Start Button" ID="{7577A64B-FCDF-4C72-A9DA-B927BCA2201F}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Collect_FoodItem" ID="{92F3DA2C-D7F7-42F1-9735-C3055B8FF735}">
+					<ChildrenList>
+						<Action Name="" ID="{A64DA35A-C1B8-4795-B656-AB4E62D09693}" ShortID="127816632">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Food Item" ID="{0FC48A8A-BC30-4425-B213-7477D93AB656}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Collect_HealthItem" ID="{DA1E17C5-5AF4-4DCF-9933-6D74DF3C51AC}"/>
+				<Event Name="Player_Hurt" ID="{C3F73B73-6F0D-4664-80D0-91137D511C9B}">
+					<ChildrenList>
+						<Action Name="" ID="{356E599C-059C-486F-BE1C-6FCC91B240C5}" ShortID="1064281840">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Player Damaged" ID="{34ED59AF-A8F6-4EEA-B466-41F7E137D47C}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Player_Hurt_Poison" ID="{AA0EC7C8-D54E-444E-BD7E-81D2A30ECCA8}">
+					<ChildrenList>
+						<Action Name="" ID="{B70C6D51-B509-4AAD-9453-439A8D46F86A}" ShortID="572821431">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Poison Damage" ID="{C146EBDD-4F68-4C04-B5B2-34F4EFABEEF8}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Mine_Explode" ID="{A8B6F1CA-1FF3-4475-801B-DA899915B00E}">
+					<ChildrenList>
+						<Action Name="" ID="{0B9BB3A0-894C-49B7-B9ED-7403A1775D4D}" ShortID="434239449">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SeaMine" ID="{8F025000-DA4B-4085-955E-7D49553E8EF6}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Ambience_Poison" ID="{3C9AF7B9-63B6-47FE-A32A-8ED15747343A}">
+					<ChildrenList>
+						<Action Name="" ID="{60EBF0EE-65C8-483C-8B75-311755731D10}" ShortID="1004160419">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Poison Ambience" ID="{ECCC7B09-47F5-4FC1-BC70-01685CD4ECFD}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Ambience_Ocean" ID="{A0F6F0EE-09BC-41B5-B608-27BA83E7E1F7}"/>
+				<Event Name="AnglerFish_Attack" ID="{F866ED06-9ACB-4457-8259-7FFCC2008CF1}">
+					<ChildrenList>
+						<Action Name="" ID="{251BEB71-2E00-4C01-8412-6A6BB8BC8101}" ShortID="973755913">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Anglerfish Attack" ID="{8E506C9E-50F7-4022-9466-1FD1784438B7}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Music_LevelTwo" ID="{E2D72F53-2C0A-4639-B833-723C6C6CC79E}">
+					<ChildrenList>
+						<Action Name="" ID="{917C5C3A-DF52-4503-BC57-4C8DED52D4B5}" ShortID="513645551">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Level 2 Music" ID="{EFE53CF2-C016-4E21-BB78-810570C30FCF}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Music_Menu" ID="{51DC0A16-BF13-4620-9A4A-26B1698AA9B5}">
+					<ChildrenList>
+						<Action Name="" ID="{F759F836-0B61-41F4-B3A4-0D3B7FA711CD}" ShortID="378301641">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Menu Music" ID="{8B77F4F4-0A8F-4C91-A4FC-1730C2C7F0CB}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

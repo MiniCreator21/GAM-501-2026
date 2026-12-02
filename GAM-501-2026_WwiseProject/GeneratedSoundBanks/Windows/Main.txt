@@ -1,0 +1,55 @@
+Event	ID	Name			Wwise Object Path	Notes
+	41810451	Player_Defeated			\Default Work Unit\Player_Defeated	
+	249784254	Ambience_Ocean			\Default Work Unit\Ambience_Ocean	
+	483508802	Player_Swim_SprintBurst			\Default Work Unit\Player_Swim_SprintBurst	
+	634619545	AnglerFish_Attack			\Default Work Unit\AnglerFish_Attack	
+	798399019	Collect_HealthItem			\Default Work Unit\Collect_HealthItem	
+	1068092414	Player_Hurt			\Default Work Unit\Player_Hurt	
+	1223406643	StartButton_Press			\Default Work Unit\StartButton_Press	
+	1598298728	Music_Menu			\Default Work Unit\Music_Menu	
+	1954010977	Player_Hurt_Poison			\Default Work Unit\Player_Hurt_Poison	
+	2106797696	Enemy_Detected_Player			\Default Work Unit\Enemy_Detected_Player	
+	2240910551	Music_LevelOne			\Default Work Unit\Music_LevelOne	
+	2656952517	Music_LevelTwo			\Default Work Unit\Music_LevelTwo	
+	2698747613	Button_Press			\Default Work Unit\Button_Press	
+	3395270329	Player_Swim			\Default Work Unit\Player_Swim	
+	3403979510	Mine_Explode			\Default Work Unit\Mine_Explode	
+	3483037829	Collect_FoodItem			\Default Work Unit\Collect_FoodItem	
+	3943957268	Ambience_Poison			\Default Work Unit\Ambience_Poison	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	371549192	Player_Swim_Switch			\Default Work Unit\Player_Swim_Switch	
+
+Switch	ID	Name	Switch Group			Notes
+	3539607328	Player_Swim_Sprint	Player_Swim_Switch			
+	3963403317	Player_Swim_Normal	Player_Swim_Switch			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	45171683	Button Click 3	.cache\9E\{9ED0D18D-C06E-11A3-C440-34ED23E0B1AF}.wem		\Containers\Default Work Unit\UI Button Click\Button Click 3		256928
+	104130045	Swim Sprint Burst	.cache\92\{92B3952B-AA9F-6B77-83CA-EB92F51BC833}.wem		\Containers\Default Work Unit\Player Swimming\Swim Sprint Burst		468144
+	246276170	mus_temp_menu	.cache\2F\{2F553342-C583-19DB-3C59-58D21DF88A91}.wem		\Containers\Default Work Unit\Menu Music\mus_temp_menu\mus_temp_menu		15203044
+	299263498	Enemy 4	.cache\3A\{3A26B94C-C25C-E719-7998-17B553FB73C9}.wem		\Containers\Default Work Unit\Enemy Detected Player\Enemy 4		1305504
+	371588428	Poison Damage	.cache\B0\{B0ECA15E-63EA-5524-BB58-A57C9875F0BA}.wem		\Containers\Default Work Unit\Player Damage (All Types)\Poison Damage		177376
+	384112318	mus_level_02	.cache\41\{412CE2A2-BB26-C4A3-1003-0D6DD0EDB60D}.wem		\Containers\Default Work Unit\Level 2 Music\mus_level_02\mus_level_02		23309984
+	416676774	Damage 1	.cache\4B\{4BFE06ED-96DE-7F52-8B7F-5EFC1311AE0E}.wem		\Containers\Default Work Unit\Player Damage (All Types)\Player Damaged\Damage 1		519072
+	486857926	Damage 3	.cache\3F\{3F5934AC-D3D0-C52F-26CF-4A88C3B25D1F}.wem		\Containers\Default Work Unit\Player Damage (All Types)\Player Damaged\Damage 3		519072
+	523478990	Button Click 2	.cache\90\{90A244D6-D81E-A879-B87C-4A13B4158CC3}.wem		\Containers\Default Work Unit\UI Button Click\Button Click 2		256928
+	578028065	Button Click 1	.cache\1D\{1D48F8C7-045B-2CE0-8A35-F474DAF2C06D}.wem		\Containers\Default Work Unit\UI Button Click\Button Click 1		256928
+	612009514	SeaMine	.cache\6C\{6C78963D-2BC1-197A-39F5-6F6EF30E8E67}.wem		\Containers\Default Work Unit\Sea Mine Explosion\SeaMine		1829792
+	628427494	Poison Ambience	.cache\87\{876A45A6-8DD2-8BF4-5EE1-FFBAA8C9A2E5}.wem		\Containers\Default Work Unit\Ambience\Poison Ambience		1506604
+	683958115	Food	.cache\40\{40061895-11DE-C004-ACCC-C129B597ADAE}.wem		\Containers\Default Work Unit\Items\Food Item\Food		519072
+	687775522	Start Button	.cache\D2\{D28726A9-420E-3537-C1EE-0484EF3393CF}.wem		\Containers\Default Work Unit\Start Button		212452
+	693721539	Death 2	.cache\24\{24F4D038-D391-B611-D4FC-71C33F2376C2}.wem		\Containers\Default Work Unit\Player Death\Death 2		781216
+	725432254	Enemy 1	.cache\95\{956B291D-BAED-8D6C-70A4-3BB96F11E1A6}.wem		\Containers\Default Work Unit\Enemy Detected Player\Enemy 1		1043360
+	760112852	Damage 4	.cache\DD\{DDFA4842-B15A-DC78-E71C-3F5DFB717644}.wem		\Containers\Default Work Unit\Player Damage (All Types)\Player Damaged\Damage 4		519072
+	773940943	Death 3	.cache\0C\{0C643A2F-3107-B45F-F73D-525422AD11F5}.wem		\Containers\Default Work Unit\Player Death\Death 3		1043360
+	798408477	Enemy 2	.cache\E9\{E921152A-CA38-8EA3-E1DA-B893E27EB0C4}.wem		\Containers\Default Work Unit\Enemy Detected Player\Enemy 2		1305504
+	826834578	Anglerfish Attack	.cache\39\{394F978F-7D0C-CAFD-DD22-344065C64B52}.wem		\Containers\Default Work Unit\Anglerfish Attack		71220
+	841446409	mus_temp_level_01	.cache\C8\{C83D3A7B-D69F-2C9D-7620-B771C760AC45}.wem		\Containers\Default Work Unit\Level 1 Music\mus_temp_level_01\mus_temp_level_01		15465440
+	877132009	Damage 2	.cache\75\{75258CE2-4600-D029-F498-9F4D87E73711}.wem		\Containers\Default Work Unit\Player Damage (All Types)\Player Damaged\Damage 2		519072
+	928629718	Swim Normal	.cache\3D\{3DF6A6E2-D687-A956-D493-52A80D2BEA14}.wem		\Containers\Default Work Unit\Player Swimming\Swimming Switch\Swim Normal		243444
+	939058832	Death 1	.cache\26\{26C9CBB5-E8EA-C0E2-E9E7-46D1789F0F65}.wem		\Containers\Default Work Unit\Player Death\Death 1		519072
+	979828875	Enemy 3	.cache\87\{874C683F-018B-8761-5DA5-97E92B03C600}.wem		\Containers\Default Work Unit\Enemy Detected Player\Enemy 3		1043360
+	1038309380	Food 2	.cache\AC\{ACB1EAB6-9448-DC91-9DC5-AAB7B2980FB5}.wem		\Containers\Default Work Unit\Items\Food Item\Food 2		781216
+	1061118652	Swim Sprint	.cache\F9\{F91BD828-768E-CD4B-836E-57CA53DD65B7}.wem		\Containers\Default Work Unit\Player Swimming\Swimming Switch\Swim Sprint		774464
+

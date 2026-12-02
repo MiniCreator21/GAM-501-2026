@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="UserProjectSettings" SchemaVersion="139">
+	<UserProjectSettingsInfo>
+		<UserProjectSettings Name="" ID="{CB17FF1D-1991-4050-985C-795B5760043A}">
+			<PropertyList>
+				<Property Name="AudioFileImporter\x64_FilesToImport" Type="string" Value="AAAAAAAAAAA="/>
+				<Property Name="AudioFilesImporter\DestinationFolder" Type="string" Value="Y:\Documents\GitHub\GAM-501-2026\GAM-501-2026_WwiseProject\Originals\SFX\"/>
+				<Property Name="Event Action List\{3C9AF7B9-63B6-47FE-A32A-8ED15747343A}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{51DC0A16-BF13-4620-9A4A-26B1698AA9B5}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{67BCF95C-3BF5-4174-A377-9D1868B9261B}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{6CC95431-1FAA-401B-8952-42EF6E845B00}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{8350A532-1E38-4EF0-84F6-824C57884DC3}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{92F3DA2C-D7F7-42F1-9735-C3055B8FF735}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{A0F6F0EE-09BC-41B5-B608-27BA83E7E1F7}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{A384560F-59AA-4DC5-A939-450B4F409C42}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{A8B6F1CA-1FF3-4475-801B-DA899915B00E}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{AA0EC7C8-D54E-444E-BD7E-81D2A30ECCA8}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{B649404C-CB15-4E73-AA3C-04DAE09D51AD}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{C3F73B73-6F0D-4664-80D0-91137D511C9B}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{DA1E17C5-5AF4-4DCF-9933-6D74DF3C51AC}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{E2D72F53-2C0A-4639-B833-723C6C6CC79E}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{F6059CC3-BADA-4316-8727-1B0E6879E388}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{F7FA509E-AABC-473F-9371-3938A2D25EF1}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{F866ED06-9ACB-4457-8259-7FFCC2008CF1}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="ExternalSourcesInputPath" Type="string">
+					<ValueList>
+						<Value Platform="Windows"></Value>
+						<Value Platform="Mac"></Value>
+					</ValueList>
+				</Property>
+				<Property Name="ExternalSourcesOutputPath" Type="string">
+					<ValueList>
+						<Value Platform="Windows">GeneratedSoundBanks\Windows\</Value>
+						<Value Platform="Mac">GeneratedSoundBanks\Mac\</Value>
+					</ValueList>
+				</Property>
+				<Property Name="General\SourceControlPluginID" Type="string" Value="{C403A906-0C19-4ED5-808E-748707065301}"/>
+				<Property Name="GenerateSoundBanks\x64_SelectedLanguages" Type="string" Value="BvDMKA=="/>
+				<Property Name="GenerateSoundBanks\x64_SelectedPlatforms" Type="string" Value="1RdinFeyDG4="/>
+				<Property Name="Interactive Music\x64_{214E9FA2-E8C5-4431-9F21-EEDF5A09E7F7} - SegmentEditorZoomInfo" Type="string" Value="gS0hH/Rs9z8BAAAAAADwP2xT5eWywxNAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
+				<Property Name="Interactive Music\x64_{5CA003EF-58F5-4161-A2D6-E99E76683364} - SegmentEditorZoomInfo" Type="string" Value="OTHkHdJHIEABAAAAAADwP3cZARl8ghRAAAAAAAAA8D8AAAAAABB1QAAAAAAAAAAA"/>
+				<Property Name="Interactive Music\x64_{9DDA19DF-17AF-4304-9423-969B9302ECD0} - SegmentEditorZoomInfo" Type="string" Value="jELRk16rJUABAAAAAADwP61CzwTXwApAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
+				<Property Name="MeterView\LastObject1" Type="string" Value="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"/>
+				<Property Name="MeterView\MeterMode1" Type="int32" Value="1"/>
+				<Property Name="Music Transition List\{136CB6CE-582E-4564-AECA-CB01B6BE405E}\Scroll Position" Type="int32" Value="0"/>
+				<Property Name="Music Transition List\{136CB6CE-582E-4564-AECA-CB01B6BE405E}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Music Transition List\{59690A53-D914-4DC5-A1DD-7FA0F8F2FD22}\Scroll Position" Type="int32" Value="0"/>
+				<Property Name="Music Transition List\{59690A53-D914-4DC5-A1DD-7FA0F8F2FD22}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Music Transition List\{8B77F4F4-0A8F-4C91-A4FC-1730C2C7F0CB}\Scroll Position" Type="int32" Value="0"/>
+				<Property Name="Music Transition List\{8B77F4F4-0A8F-4C91-A4FC-1730C2C7F0CB}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Music Transition List\{EFE53CF2-C016-4E21-BB78-810570C30FCF}\Scroll Position" Type="int32" Value="0"/>
+				<Property Name="Music Transition List\{EFE53CF2-C016-4E21-BB78-810570C30FCF}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="OverrideCacheFolder\Active" Type="bool" Value="False"/>
+				<Property Name="OverrideCacheFolder\Path" Type="string" Value=".cache"/>
+				<Property Name="OverrideOriginalFolder\Active" Type="bool" Value="False"/>
+				<Property Name="OverrideOriginalFolder\Path" Type="string" Value="Originals"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\Audio_FocusedObject" Type="string" Value="{27092F88-225A-1154-6725-C8A34F3D4482}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentSearch" Type="string" Value=""/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentTab" Type="int32" Value="2"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\Events_FocusedObject" Type="string" Value="{A69BF0FC-D84A-487C-ABDD-56F71CB2A126}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\Game Syncs_FocusedObject" Type="string" Value="{CB6175F1-6080-4A23-92EF-0807E304D0C1}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\Queries_FocusedObject" Type="string" Value="{23EC2DE3-3ED8-4B82-AC99-92E25F2E4C6B}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\Sessions_FocusedObject" Type="string" Value="{4C96B38B-3DB4-40C7-91C9-665510E38993}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\ShareSets_FocusedObject" Type="string" Value="{41093F77-829F-4D88-8601-E8B25F3D4781}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\SoundBanks_FocusedObject" Type="string" Value="{C2D1C8D0-F76B-4D88-B778-0182D7F44A83}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\x64_Audio_LastExpandedState" Type="string" Value="iC8JJ1oiVBFnJcijTz1EguraiCN1l8ZGou3FIio5d1b4u6dewGRQSoghoH6L4h1o"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\x64_Events_LastExpandedState" Type="string" Value="/PCbpkrYfEir3Vb3HLKhJt71mjAfA+BMm5vApTYnU0M="/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\x64_Game Syncs_LastExpandedState" Type="string" Value="8XVhy4BgI0qS7wgH4wTQwbnnqVnJYRpGqW9Jl7VBpZyOgSVAfwlySraSuKLiZj3L/Fd2bFhHQU29TGiwn5HbKQ=="/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\x64_Queries_LastExpandedState" Type="string" Value="4y3sI9g+gkusmZLiXy5Maw=="/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\x64_Sessions_LastExpandedState" Type="string" Value="i7OWTLQ9x0CRyWZVEOOJk/eqd2Rl45BJo5Llm4JLZBjN5FEXGIAsTpqKx3dk0dZT"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\x64_ShareSets_LastExpandedState" Type="string" Value="dz8JQZ+CiE2GAeiyXz1HgaDdewGxG+FMgHd5WU7EWFxAIKFKnAQPQKvNbu0ZLsHXQnPDFEc4/0mgXFAHmRvtUEeFzTJGqUdFu7Fp9E55YTkupvS2m0+mRbKAyAaF5lKWnRgRv2JDUEKMdrgorLrZdw=="/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\x64_SoundBanks_LastExpandedState" Type="string" Value="P2eOyUyiqEiWDxBWX/5woIEFJgHUAUFKk8gjrAVd93o="/>
+				<Property Name="SoundBankHeaderFilePath" Type="string" Value="GeneratedSoundBanks\"/>
+				<Property Name="SoundBankPaths" Type="string">
+					<ValueList>
+						<Value Platform="Windows">GeneratedSoundBanks\Windows\</Value>
+						<Value Platform="Mac">GeneratedSoundBanks\Mac\</Value>
+					</ValueList>
+				</Property>
+				<Property Name="SoundBankPostGenerateCustomCmdDescription" Type="string">
+					<ValueList>
+						<Value Platform="Windows"></Value>
+						<Value Platform="Mac"></Value>
+					</ValueList>
+				</Property>
+				<Property Name="SoundBankPostGenerateCustomCmdLines" Type="string">
+					<ValueList>
+						<Value Platform="Windows"></Value>
+						<Value Platform="Mac"></Value>
+					</ValueList>
+				</Property>
+				<Property Name="SoundBankPreGenerateCustomCmdDescription" Type="string">
+					<ValueList>
+						<Value Platform="Windows"></Value>
+						<Value Platform="Mac"></Value>
+					</ValueList>
+				</Property>
+				<Property Name="SoundBankPreGenerateCustomCmdLines" Type="string">
+					<ValueList>
+						<Value Platform="Windows"></Value>
+						<Value Platform="Mac"></Value>
+					</ValueList>
+				</Property>
+				<Property Name="SwitchContainerEditorLocation\{698DA3FE-781A-4776-A2F0-406CD12914F2}\x64_Collapsed States" Type="string" Value=""/>
+			</PropertyList>
+		</UserProjectSettings>
+	</UserProjectSettingsInfo>
+</WwiseDocument>
