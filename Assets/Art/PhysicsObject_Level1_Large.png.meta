@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1fcd79ada67f92e4a826eeaf3d292f26
+guid: 45af40a2a36eac547827063006654f7d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2532829690419325676
-    second: Fishgame Playersprite_0
+      213: -5410850202237702522
+    second: PhysicsObject_Level1_Large_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -152,13 +152,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Fishgame Playersprite_0
+      name: PhysicsObject_Level1_Large_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 56
-        height: 28
+        width: 196
+        height: 224
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -167,8 +167,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4155ef9e0d499dcd0800000000000000
-      internalID: -2532829690419325676
+      spriteID: 68e65c2b86cc8e4b0800000000000000
+      internalID: -5410850202237702522
       vertices: []
       indices: 
       edges: []
@@ -187,7 +187,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Fishgame Playersprite_0: -2532829690419325676
+      PhysicsObject_Level1_Large_0: -5410850202237702522
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -38,7 +38,7 @@ public class Poison : MonoBehaviour
 
     private IEnumerator PoisonPlayer()
     {
-        player.Damage(poisonDamage);
+        player.Damage(poisonDamage, gameObject);
         yield return new WaitForSeconds(1f);
         if (poisonPlayer) StartCoroutine(PoisonPlayer());
     }

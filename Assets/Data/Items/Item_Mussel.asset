@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1b471147bf970de41a3165d22c6fa3e0, type: 3}
-  m_Name: Item_Placeholder
+  m_Name: Item_Mussel
   m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
-  itemID: Placeholder
-  displayName: Placeholder
-  sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
+  itemID: mussel
+  displayName: Mussel
+  sprite: {fileID: 21300000, guid: f8b0a948aa26f5f4083e49d238798039, type: 3}
   collectable: 1

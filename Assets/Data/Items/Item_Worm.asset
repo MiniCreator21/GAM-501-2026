@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1b471147bf970de41a3165d22c6fa3e0, type: 3}
-  m_Name: Item_Placeholder_3
+  m_Name: Item_Worm
   m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
-  itemID: placeholder3
-  displayName: Placeholder3
-  sprite: {fileID: -5177388603050735206, guid: 71ebafeef3c03457483266a33ab2b270, type: 3}
+  itemID: worm
+  displayName: Worm
+  sprite: {fileID: 21300000, guid: b9b6553fb3795fc42b22d9f9dbd07f15, type: 3}
   collectable: 1
