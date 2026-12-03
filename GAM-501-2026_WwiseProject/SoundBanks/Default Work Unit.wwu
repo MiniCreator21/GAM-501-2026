@@ -22,6 +22,7 @@
 						<ObjectRef Name="Collect_HealthItem" ID="{DA1E17C5-5AF4-4DCF-9933-6D74DF3C51AC}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Music_LevelOne" ID="{B649404C-CB15-4E73-AA3C-04DAE09D51AD}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Enemy_Detected_Player" ID="{8350A532-1E38-4EF0-84F6-824C57884DC3}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Music_LevelThree" ID="{8BDFB26D-D472-4F5A-ACE2-A037AD806D53}" WorkUnitID="{1BDD3A5A-79AD-40C7-A8CB-612E392B8AF8}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>

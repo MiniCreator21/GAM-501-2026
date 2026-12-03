@@ -136,7 +136,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Ambience_Ocean" ID="{A0F6F0EE-09BC-41B5-B608-27BA83E7E1F7}"/>
+				<Event Name="Ambience_Ocean" ID="{A0F6F0EE-09BC-41B5-B608-27BA83E7E1F7}">
+					<ChildrenList>
+						<Action Name="" ID="{D9799577-A688-4132-8975-7AACEB2EB03F}" ShortID="348201657">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Water Ambience" ID="{8B246DA2-4099-4BA4-892F-702A77A557CB}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 				<Event Name="AnglerFish_Attack" ID="{F866ED06-9ACB-4457-8259-7FFCC2008CF1}">
 					<ChildrenList>
 						<Action Name="" ID="{251BEB71-2E00-4C01-8412-6A6BB8BC8101}" ShortID="973755913">
@@ -164,7 +174,18 @@
 						<Action Name="" ID="{F759F836-0B61-41F4-B3A4-0D3B7FA711CD}" ShortID="378301641">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="Menu Music" ID="{8B77F4F4-0A8F-4C91-A4FC-1730C2C7F0CB}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+									<ObjectRef Name="Menu Music" ID="{EAC9B01F-248B-4F04-A7FA-FD142AF1F72D}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Music_LevelThree" ID="{8BDFB26D-D472-4F5A-ACE2-A037AD806D53}">
+					<ChildrenList>
+						<Action Name="" ID="{C7EC7154-9F91-4F85-87D7-2D36683BBB2F}" ShortID="370589686">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Level 3 Music" ID="{591C3BF0-4852-4400-8C40-AE5A7DBA3A42}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

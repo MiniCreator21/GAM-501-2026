@@ -22,6 +22,7 @@ namespace AK
         static const AkUniqueID ENEMY_DETECTED_PLAYER = 2106797696U;
         static const AkUniqueID MINE_EXPLODE = 3403979510U;
         static const AkUniqueID MUSIC_LEVELONE = 2240910551U;
+        static const AkUniqueID MUSIC_LEVELTHREE = 567205943U;
         static const AkUniqueID MUSIC_LEVELTWO = 2656952517U;
         static const AkUniqueID MUSIC_MENU = 1598298728U;
         static const AkUniqueID PLAYER_DEFEATED = 41810451U;
@@ -40,8 +41,8 @@ namespace AK
 
             namespace SWITCH
             {
-                static const AkUniqueID PLAYER_SWIM_NORMAL = 3963403317U;
-                static const AkUniqueID PLAYER_SWIM_SPRINT = 3539607328U;
+                static const AkUniqueID SWIM_NORMAL = 129975065U;
+                static const AkUniqueID SWIM_SPRINT = 3349056788U;
             } // namespace SWITCH
         } // namespace PLAYER_SWIM_SWITCH
 
