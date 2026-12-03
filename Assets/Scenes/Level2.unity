@@ -6230,7 +6230,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   levelHeight: 128
-  levelTime: 2
+  levelTime: 1.8
   timeBeforePoisonFall: 5
   poisonDamage: 0.05
 --- !u!1 &1633063277

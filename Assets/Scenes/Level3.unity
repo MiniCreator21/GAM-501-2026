@@ -6755,7 +6755,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   levelHeight: 128
-  levelTime: 1.25
+  levelTime: 1.1
   timeBeforePoisonFall: 2
   poisonDamage: 0.05
 --- !u!4 &1606268229 stripped
