@@ -21,7 +21,7 @@ public class Poison : MonoBehaviour
     }
     private void CalculateSpeed()
     {
-        speed = (levelHeight - screenHeight) / (levelTime * 60f);
+        speed = (levelHeight - screenHeight) / (levelTime * 60f - timeBeforePoisonFall);
     }
 
     void FixedUpdate()
