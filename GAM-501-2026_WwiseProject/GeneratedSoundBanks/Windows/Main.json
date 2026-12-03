@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C2D1C8D0-F76B-4D88-B778-0182D7F44A83}",
     "Language": "SFX",
-    "Hash": "{EFD6A654-80A5-91DF-1A67-9D9474696FA1}",
+    "Hash": "{5445D0DB-D49A-2567-0A5F-8375A0491971}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -32,12 +32,12 @@
       "CachePath": "92/{92B3952B-AA9F-6B77-83CA-EB92F51BC833}.wem"
      },
      {
-      "Id": "246276170",
+      "Id": "210625846",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
-      "ShortName": "mus_temp_menu.wav",
-      "CachePath": "2F/{2F553342-C583-19DB-3C59-58D21DF88A91}.wem"
+      "ShortName": "Stage 1 placerholder (Fish game ost).wav",
+      "CachePath": "A3/{A376D8C2-0C38-AD48-BCD9-8AC631DF8EEA}.wem"
      },
      {
       "Id": "299263498",
@@ -109,7 +109,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Poison Ambience.wav",
-      "CachePath": "87/{876A45A6-8DD2-8BF4-5EE1-FFBAA8C9A2E5}.wem"
+      "CachePath": "0B/{0B1ADA76-812C-9BFB-7429-55B60C36746C}.wem"
      },
      {
       "Id": "683958115",
@@ -152,6 +152,14 @@
       "CachePath": "DD/{DDFA4842-B15A-DC78-E71C-3F5DFB717644}.wem"
      },
      {
+      "Id": "763526581",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "mus_final_menu.wav",
+      "CachePath": "43/{43E0018E-787E-86A5-E0ED-CA07D6F465D8}.wem"
+     },
+     {
       "Id": "773940943",
       "Language": "SFX",
       "Streaming": "false",
@@ -174,14 +182,6 @@
       "Location": "Memory",
       "ShortName": "Anglerfish Attack.wav",
       "CachePath": "39/{394F978F-7D0C-CAFD-DD22-344065C64B52}.wem"
-     },
-     {
-      "Id": "841446409",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "mus_temp_level_01.wav",
-      "CachePath": "C8/{C83D3A7B-D69F-2C9D-7620-B771C760AC45}.wem"
      },
      {
       "Id": "877132009",
@@ -216,6 +216,22 @@
       "CachePath": "87/{874C683F-018B-8761-5DA5-97E92B03C600}.wem"
      },
      {
+      "Id": "1021310048",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Level 3 ost.wav",
+      "CachePath": "4D/{4D675498-6372-E864-1B53-65D9E2B01346}.wem"
+     },
+     {
+      "Id": "1033987365",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Water Ambience\\Water Ambience.wav",
+      "CachePath": "17/{17352DB5-C886-7F71-7902-3617D6B039A9}.wem"
+     },
+     {
       "Id": "1038309380",
       "Language": "SFX",
       "Streaming": "false",
@@ -238,10 +254,12 @@
       "Name": "Ambience_Ocean",
       "ObjectPath": "\\Events\\Default Work Unit\\Ambience_Ocean",
       "GUID": "{A0F6F0EE-09BC-41B5-B608-27BA83E7E1F7}",
-      "MaxAttenuation": "0",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "1033987365"
+       }
+      ]
      },
      {
       "Id": "3943957268",
@@ -249,9 +267,7 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Ambience_Poison",
       "GUID": "{3C9AF7B9-63B6-47FE-A32A-8ED15747343A}",
       "MaxAttenuation": "100",
-      "DurationType": "OneShot",
-      "DurationMin": "7.8461456",
-      "DurationMax": "7.8461456",
+      "DurationType": "Infinite",
       "MediaRefs": [
        {
         "Id": "628427494"
@@ -364,7 +380,19 @@
       "DurationType": "Infinite",
       "MediaRefs": [
        {
-        "Id": "841446409"
+        "Id": "210625846"
+       }
+      ]
+     },
+     {
+      "Id": "567205943",
+      "Name": "Music_LevelThree",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music_LevelThree",
+      "GUID": "{8BDFB26D-D472-4F5A-ACE2-A037AD806D53}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "1021310048"
        }
       ]
      },
@@ -373,7 +401,9 @@
       "Name": "Music_LevelTwo",
       "ObjectPath": "\\Events\\Default Work Unit\\Music_LevelTwo",
       "GUID": "{E2D72F53-2C0A-4639-B833-723C6C6CC79E}",
-      "DurationType": "Infinite",
+      "DurationType": "OneShot",
+      "DurationMin": "121.66216",
+      "DurationMax": "121.66216",
       "MediaRefs": [
        {
         "Id": "384112318"
@@ -388,7 +418,7 @@
       "DurationType": "Infinite",
       "MediaRefs": [
        {
-        "Id": "246276170"
+        "Id": "763526581"
        }
       ]
      },
@@ -460,7 +490,7 @@
         "SwitchValue": {
          "GroupType": "Switch",
          "GroupId": "371549192",
-         "Id": "3539607328",
+         "Id": "3349056788",
          "GUID": "{2304C44A-03AC-4792-A6CE-221B6E04FE97}"
         },
         "MediaRefs": [
@@ -473,7 +503,7 @@
         "SwitchValue": {
          "GroupType": "Switch",
          "GroupId": "371549192",
-         "Id": "3963403317",
+         "Id": "129975065",
          "GUID": "{897083AF-CDBB-46E1-AFE1-A3516771092C}",
          "Default": "true"
         },
@@ -522,22 +552,22 @@
       "GUID": "{D49B74F1-B56A-4287-A76A-9D35143584D9}",
       "Switches": [
        {
-        "Id": "3539607328",
-        "Name": "Player_Swim_Sprint",
-        "ObjectPath": "\\Switches\\Default Work Unit\\Player_Swim_Switch\\Player_Swim_Sprint",
-        "GUID": "{2304C44A-03AC-4792-A6CE-221B6E04FE97}"
+        "Id": "129975065",
+        "Name": "Swim_Normal",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Player_Swim_Switch\\Swim_Normal",
+        "GUID": "{897083AF-CDBB-46E1-AFE1-A3516771092C}"
        },
        {
-        "Id": "3963403317",
-        "Name": "Player_Swim_Normal",
-        "ObjectPath": "\\Switches\\Default Work Unit\\Player_Swim_Switch\\Player_Swim_Normal",
-        "GUID": "{897083AF-CDBB-46E1-AFE1-A3516771092C}"
+        "Id": "3349056788",
+        "Name": "Swim_Sprint",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Player_Swim_Switch\\Swim_Sprint",
+        "GUID": "{2304C44A-03AC-4792-A6CE-221B6E04FE97}"
        }
       ]
      }
     ]
    }
   ],
-  "FileHash": "{C5D73219-12A2-84F5-03C7-A2BD0F5019F3}"
+  "FileHash": "{A9153A80-91C3-A45B-F94B-8A53C9FDE2BA}"
  }
 }

@@ -4152,7 +4152,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f5ae6471c0be7472e86cf96e5340fe51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkAmbient
-  triggerList: 
+  triggerList: f7e1664c
   useOtherObject: 0
   actionOnEventType: 0
   curveInterpolation: 4
@@ -5858,6 +5858,10 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: d0e2f71a3a89648eaa5c7576c6dc9ebf, type: 2}
+  Ambience_Ocean:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 6065c283cc9844df097a0814199d4113, type: 2}
 --- !u!4 &1725477681
 Transform:
   m_ObjectHideFlags: 0

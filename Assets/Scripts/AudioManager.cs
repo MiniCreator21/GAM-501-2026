@@ -20,14 +20,16 @@ public class AudioManager : MonoBehaviour
     public AK.Wwise.Event Collect_HealthItem;
     public AK.Wwise.Event Button_Press;
     public AK.Wwise.Event StartButton_Press;
-    //public AK.Wwise.Event Ambience_Ocean
+    public AK.Wwise.Event Ambience_Ocean;
     void Start()
     {
         Player_Swim_Switch_Trigger(false);
         Player_Swim.Post(player);
         if (debugLogAudio) Debug.Log("AUDIO: Player_Swim LOOP started");
-        //Ambience_Poison.Post(poison);
-        //if (debugLogAudio) Debug.Log("AUDIO: Ambience_Poison LOOP started");
+        Ambience_Poison.Post(poison);
+        if (debugLogAudio) Debug.Log("AUDIO: Ambience_Poison LOOP started");
+        Ambience_Ocean.Post(player);
+        if (debugLogAudio) Debug.Log("AUDIO: Ambience_Ocean LOOP started");
     }
 
     public void Player_Swim_Switch_Trigger(bool sprinting)

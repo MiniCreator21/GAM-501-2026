@@ -17,17 +17,15 @@
 						<Reference Name="PlaylistRoot">
 							<Custom>
 								<MusicPlaylistItem Name="" ID="{38C614D7-404B-4987-BF48-58416187D66A}" ShortID="902421770">
-									<PropertyList>
-										<Property Name="LoopCount" Type="int16" Value="0"/>
-									</PropertyList>
 									<ChildrenList>
-										<MusicPlaylistItem Name="" ID="{1A0A6459-7BCF-4235-9F0C-EC03FB48F93E}" ShortID="171644310">
+										<MusicPlaylistItem Name="" ID="{E005CF28-AC56-4F2A-86BC-397F7A681CE0}" ShortID="643359335">
 											<PropertyList>
+												<Property Name="LoopCount" Type="int16" Value="0"/>
 												<Property Name="PlaylistItemType" Type="int16" Value="1"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Segment">
-													<ObjectRef Name="mus_temp_level_01" ID="{214E9FA2-E8C5-4431-9F21-EEDF5A09E7F7}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+													<ObjectRef Name="mus_level_01" ID="{8726DD91-439A-407A-BA30-993812C89223}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
 												</Reference>
 											</ReferenceList>
 										</MusicPlaylistItem>
@@ -41,7 +39,6 @@
 									<PropertyList>
 										<Property Name="IsFolder" Type="bool" Value="True"/>
 									</PropertyList>
-									<ReferenceList/>
 									<ChildrenList>
 										<Transition Name="Transition" ID="{38B4794A-3B7B-428C-AB38-796F8D533678}"/>
 									</ChildrenList>
@@ -50,9 +47,9 @@
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Segment Name="mus_temp_level_01" ID="{214E9FA2-E8C5-4431-9F21-EEDF5A09E7F7}" ShortID="423890244">
+						<Segment Name="mus_level_01" ID="{8726DD91-439A-407A-BA30-993812C89223}" ShortID="12026352">
 							<PropertyList>
-								<Property Name="EndPosition" Type="Real64" Value="119117.647058824"/>
+								<Property Name="EndPosition" Type="Real64" Value="132332.645833333"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -63,102 +60,42 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<Track Name="mus_temp_level_01" ID="{22810D4C-3550-48A3-89F2-1FC74D060356}" ShortID="210231226">
+								<Track Name="Stage 1 placerholder (Fish game ost)" ID="{9DF737E8-3A40-427E-ABBA-3E4562841A15}" ShortID="124492478">
 									<ReferenceList>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
 										</Reference>
 										<Reference Name="TransitionRoot">
 											<Custom>
-												<Transition Name="Root" ID="{B9913182-5003-4B59-B737-DC98964612A9}">
+												<Transition Name="Root" ID="{4AF8D088-F049-4520-ADE9-6973078FCC9C}">
 													<PropertyList>
 														<Property Name="IsFolder" Type="bool" Value="True"/>
 													</PropertyList>
-													<ReferenceList/>
 												</Transition>
 											</Custom>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="mus_temp_level_01" ID="{215C8458-7AA3-447A-8B0E-23C503EE2FA1}">
+										<AudioFileSource Name="Stage 1 placerholder (Fish game ost)" ID="{6D8C3B80-051C-405B-B63A-C7794C53CC20}">
 											<Language>SFX</Language>
-											<AudioFile>mus_temp_level_01.wav</AudioFile>
+											<AudioFile>Stage 1 placerholder (Fish game ost).wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="841446409"/>
+												<MediaID ID="210625846"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
 									<ObjectLists>
 										<ObjectList Name="Sequences">
-											<TrackSequence Name="" ID="{0B113921-6F58-46EA-BEA1-FF963195718B}">
+											<TrackSequence Name="" ID="{803DC644-D71F-4E63-8295-8909FB319A7F}">
 												<ObjectLists>
 													<ObjectList Name="Clips">
-														<AudioClip Name="mus_temp_level_01" ID="{76F25704-0A2D-43B4-B551-B934D849CF34}">
+														<AudioClip Name="Stage 1 placerholder (Fish game ost)" ID="{AF08FF0F-8F42-4394-A1A1-39AC95CB73CB}">
 															<PropertyList>
-																<Property Name="EndTrimOffset" Type="Real64" Value="72058.8235294117"/>
-																<Property Name="FadeInDuration" Type="Real64" Value="7717.53854518836"/>
-																<Property Name="FadeOutDuration" Type="Real64" Value="2736.1904851681"/>
+																<Property Name="EndTrimOffset" Type="Real64" Value="132332.645833333"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
 															</PropertyList>
-															<AudioSourceRef Name="mus_temp_level_01" ID="{215C8458-7AA3-447A-8B0E-23C503EE2FA1}"/>
-															<PropertyCurveList>
-																<PropertyCurve PropertyName="Highpass">
-																	<Curve Name="" ID="{52DD839D-A257-46B9-B5BA-4FAE6BC60D0B}">
-																		<PropertyList>
-																			<Property Name="Flags" Type="int32" Value="1"/>
-																		</PropertyList>
-																		<PointList>
-																			<Point>
-																				<XPos>0</XPos>
-																				<YPos>0</YPos>
-																				<Flags>5</Flags>
-																			</Point>
-																			<Point>
-																				<XPos>72.05882</XPos>
-																				<YPos>0</YPos>
-																				<Flags>37</Flags>
-																			</Point>
-																		</PointList>
-																	</Curve>
-																</PropertyCurve>
-																<PropertyCurve PropertyName="Lowpass">
-																	<Curve Name="" ID="{39D38762-6278-4F02-918F-71C1CE3770C6}">
-																		<PropertyList>
-																			<Property Name="Flags" Type="int32" Value="1"/>
-																		</PropertyList>
-																		<PointList>
-																			<Point>
-																				<XPos>0</XPos>
-																				<YPos>0</YPos>
-																				<Flags>5</Flags>
-																			</Point>
-																			<Point>
-																				<XPos>72.05882</XPos>
-																				<YPos>0</YPos>
-																				<Flags>37</Flags>
-																			</Point>
-																		</PointList>
-																	</Curve>
-																</PropertyCurve>
-																<PropertyCurve PropertyName="Volume">
-																	<Curve Name="" ID="{566A01E3-0B6A-4A62-9A10-8C03F482206F}">
-																		<PropertyList>
-																			<Property Name="Flags" Type="int32" Value="3"/>
-																		</PropertyList>
-																		<PointList>
-																			<Point>
-																				<XPos>0</XPos>
-																				<YPos>0</YPos>
-																				<Flags>5</Flags>
-																			</Point>
-																			<Point>
-																				<XPos>72.05882</XPos>
-																				<YPos>0</YPos>
-																				<Flags>37</Flags>
-																			</Point>
-																		</PointList>
-																	</Curve>
-																</PropertyCurve>
-															</PropertyCurveList>
+															<AudioSourceRef Name="Stage 1 placerholder (Fish game ost)" ID="{6D8C3B80-051C-405B-B63A-C7794C53CC20}"/>
 														</AudioClip>
 													</ObjectList>
 												</ObjectLists>
@@ -169,11 +106,11 @@
 							</ChildrenList>
 							<ObjectLists>
 								<ObjectList Name="Cues">
-									<Cue Name="Entry Cue" ID="{C1320A6F-E0EA-49D9-B8BA-A961F929F099}"/>
-									<Cue Name="Exit Cue" ID="{C71B14BA-C9F6-4D6F-9D4B-F047D8B595FB}">
+									<Cue Name="Entry Cue" ID="{C6B7A1AC-CBBF-4B08-88E1-43C468E71EDC}"/>
+									<Cue Name="Exit Cue" ID="{8F12D98C-A57E-47E9-BD73-C8CB46FB6CC2}">
 										<PropertyList>
 											<Property Name="CueType" Type="int16" Value="1"/>
-											<Property Name="TimeMs" Type="Real64" Value="68929.4667315236"/>
+											<Property Name="TimeMs" Type="Real64" Value="132332.645833333"/>
 										</PropertyList>
 									</Cue>
 								</ObjectList>
@@ -182,6 +119,13 @@
 					</ChildrenList>
 				</MusicPlaylistContainer>
 				<RandomSequenceContainer Name="Enemy Detected Player" ID="{079F0B3E-1C13-4B6E-8048-F79BC71D8B1F}" ShortID="739872194">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-15</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
@@ -388,6 +332,9 @@
 				<Folder Name="Ambience" ID="{D74AD9C4-94E9-44D8-B950-21074F6DDACE}" ShortID="72852124">
 					<ChildrenList>
 						<Sound Name="Water Ambience" ID="{8B246DA2-4099-4BA4-892F-702A77A557CB}" ShortID="855486433">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
@@ -398,6 +345,10 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="Water Ambience" ID="{6EACE2CE-5056-4B13-8248-9FAE0424BEF3}">
+									<PropertyList>
+										<Property Name="LoopEnd" Type="Real64" Value="65.18176"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>Water Ambience\Water Ambience.wav</AudioFile>
 									<MediaIDList>
@@ -411,6 +362,7 @@
 						</Sound>
 						<Sound Name="Poison Ambience" ID="{ECCC7B09-47F5-4FC1-BC70-01685CD4ECFD}" ShortID="720871013">
 							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="Lowpass" Type="int16">
 									<ValueList>
 										<Value>21</Value>
@@ -418,7 +370,7 @@
 								</Property>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>11</Value>
+										<Value>1</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -597,7 +549,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
 								</Reference>
 								<Reference Name="DefaultSwitchOrState">
-									<ObjectRef Name="Player_Swim_Normal" ID="{897083AF-CDBB-46E1-AFE1-A3516771092C}" WorkUnitID="{A332FC6E-563B-4386-AA0D-38909FB54EA8}"/>
+									<ObjectRef Name="Swim_Normal" ID="{897083AF-CDBB-46E1-AFE1-A3516771092C}" WorkUnitID="{A332FC6E-563B-4386-AA0D-38909FB54EA8}"/>
 								</Reference>
 								<Reference Name="OutputBus">
 									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
@@ -700,13 +652,13 @@
 								</GroupingBehaviorList>
 								<GroupingList>
 									<Grouping>
-										<SwitchRef Name="Player_Swim_Sprint" ID="{2304C44A-03AC-4792-A6CE-221B6E04FE97}"/>
+										<SwitchRef Name="Swim_Sprint" ID="{2304C44A-03AC-4792-A6CE-221B6E04FE97}"/>
 										<ItemList>
 											<ItemRef Name="Swim Sprint" ID="{55F1E42B-CD9A-4D03-AFAC-9736F743AD79}"/>
 										</ItemList>
 									</Grouping>
 									<Grouping>
-										<SwitchRef Name="Player_Swim_Normal" ID="{897083AF-CDBB-46E1-AFE1-A3516771092C}"/>
+										<SwitchRef Name="Swim_Normal" ID="{897083AF-CDBB-46E1-AFE1-A3516771092C}"/>
 										<ItemList>
 											<ItemRef Name="Swim Normal" ID="{2A7653B8-64FA-4B1C-884F-F539DD77F9E7}"/>
 										</ItemList>
@@ -741,6 +693,13 @@
 				<Folder Name="Items" ID="{EC3E6721-466F-4EB8-BF8D-6F9BAFB7319E}" ShortID="147697907">
 					<ChildrenList>
 						<RandomSequenceContainer Name="Food Item" ID="{0FC48A8A-BC30-4425-B213-7477D93AB656}" ShortID="329304609">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
@@ -1045,10 +1004,12 @@
 						<Reference Name="PlaylistRoot">
 							<Custom>
 								<MusicPlaylistItem Name="" ID="{82049DBD-B8CD-4A20-8DFE-89EEA1684A9E}" ShortID="442299856">
+									<PropertyList>
+										<Property Name="PlayMode" Type="int16" Value="1"/>
+									</PropertyList>
 									<ChildrenList>
 										<MusicPlaylistItem Name="" ID="{A9BB5071-2550-4313-B162-6DE0929E6A45}" ShortID="1033107350">
 											<PropertyList>
-												<Property Name="LoopCount" Type="int16" Value="0"/>
 												<Property Name="PlaylistItemType" Type="int16" Value="1"/>
 											</PropertyList>
 											<ReferenceList>
@@ -1067,9 +1028,23 @@
 									<PropertyList>
 										<Property Name="IsFolder" Type="bool" Value="True"/>
 									</PropertyList>
-									<ReferenceList/>
 									<ChildrenList>
-										<Transition Name="Transition" ID="{E9FBE512-F580-431F-BD28-8DF3EDC2E74A}"/>
+										<Transition Name="Transition" ID="{E9FBE512-F580-431F-BD28-8DF3EDC2E74A}">
+											<PropertyList>
+												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="SourceFadeOut">
+													<Custom>
+														<Fade Name="Source Fade-out" ID="{031415B0-AABF-4287-BFAB-F0211C4297D4}">
+															<PropertyList>
+																<Property Name="FadeType" Type="int16" Value="1"/>
+															</PropertyList>
+														</Fade>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+										</Transition>
 									</ChildrenList>
 								</Transition>
 							</Custom>
@@ -1078,7 +1053,7 @@
 					<ChildrenList>
 						<Segment Name="mus_level_02" ID="{9DDA19DF-17AF-4304-9423-969B9302ECD0}" ShortID="616199878">
 							<PropertyList>
-								<Property Name="EndPosition" Type="Real64" Value="108951.232055496"/>
+								<Property Name="EndPosition" Type="Real64" Value="121662.160367919"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -1100,7 +1075,6 @@
 													<PropertyList>
 														<Property Name="IsFolder" Type="bool" Value="True"/>
 													</PropertyList>
-													<ReferenceList/>
 												</Transition>
 											</Custom>
 										</Reference>
@@ -1121,8 +1095,8 @@
 													<ObjectList Name="Clips">
 														<AudioClip Name="mus_level_02" ID="{F480BF63-7B42-4C15-B993-9BEA24861ED4}">
 															<PropertyList>
-																<Property Name="EndTrimOffset" Type="Real64" Value="108951.232055496"/>
-																<Property Name="FadeOutDuration" Type="Real64" Value="4747.05490670045"/>
+																<Property Name="EndTrimOffset" Type="Real64" Value="121662.160367919"/>
+																<Property Name="FadeOutDuration" Type="Real64" Value="1756.76746418776"/>
 															</PropertyList>
 															<AudioSourceRef Name="mus_level_02" ID="{7A7F52B1-EC17-45AB-A2E0-307F7F8AACD3}"/>
 															<PropertyCurveList>
@@ -1138,7 +1112,7 @@
 																				<Flags>5</Flags>
 																			</Point>
 																			<Point>
-																				<XPos>108.95123</XPos>
+																				<XPos>121.66216</XPos>
 																				<YPos>0</YPos>
 																				<Flags>37</Flags>
 																			</Point>
@@ -1157,7 +1131,7 @@
 																				<Flags>5</Flags>
 																			</Point>
 																			<Point>
-																				<XPos>108.95123</XPos>
+																				<XPos>121.66216</XPos>
 																				<YPos>0</YPos>
 																				<Flags>37</Flags>
 																			</Point>
@@ -1176,7 +1150,7 @@
 																				<Flags>5</Flags>
 																			</Point>
 																			<Point>
-																				<XPos>108.95123</XPos>
+																				<XPos>121.66216</XPos>
 																				<YPos>0</YPos>
 																				<Flags>37</Flags>
 																			</Point>
@@ -1194,15 +1168,11 @@
 							</ChildrenList>
 							<ObjectLists>
 								<ObjectList Name="Cues">
-									<Cue Name="Entry Cue" ID="{DA0DE0F1-9063-42C6-9D17-11FDE61F04EC}">
-										<PropertyList>
-											<Property Name="TimeMs" Type="Real64" Value="59248.3924079087"/>
-										</PropertyList>
-									</Cue>
+									<Cue Name="Entry Cue" ID="{DA0DE0F1-9063-42C6-9D17-11FDE61F04EC}"/>
 									<Cue Name="Exit Cue" ID="{9C7BF229-2816-4983-83B1-93627CCD2A58}">
 										<PropertyList>
 											<Property Name="CueType" Type="int16" Value="1"/>
-											<Property Name="TimeMs" Type="Real64" Value="104029.931985795"/>
+											<Property Name="TimeMs" Type="Real64" Value="121479.603629277"/>
 										</PropertyList>
 									</Cue>
 								</ObjectList>
@@ -1210,7 +1180,7 @@
 						</Segment>
 					</ChildrenList>
 				</MusicPlaylistContainer>
-				<MusicPlaylistContainer Name="Menu Music" ID="{8B77F4F4-0A8F-4C91-A4FC-1730C2C7F0CB}" ShortID="73460221">
+				<MusicPlaylistContainer Name="Menu Music" ID="{EAC9B01F-248B-4F04-A7FA-FD142AF1F72D}" ShortID="586320823">
 					<PropertyList>
 						<Property Name="Tempo" Type="Real64" Value="110"/>
 					</PropertyList>
@@ -1223,16 +1193,26 @@
 						</Reference>
 						<Reference Name="PlaylistRoot">
 							<Custom>
-								<MusicPlaylistItem Name="" ID="{1723FC38-C5DD-4243-BA9A-695A668DE0EF}" ShortID="663515994">
+								<MusicPlaylistItem Name="" ID="{D2CACCFF-2D4F-4C6C-8C75-740AABB98256}" ShortID="195036748">
 									<ChildrenList>
-										<MusicPlaylistItem Name="" ID="{B3D7AD57-33E4-4551-B0A4-F3EFCF2E7C86}" ShortID="609103966">
+										<MusicPlaylistItem Name="" ID="{20C5A4A4-EA58-4DD9-ADD9-10599E952978}" ShortID="679452125">
+											<PropertyList>
+												<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Segment">
+													<ObjectRef Name="mus_final_menu" ID="{F0D2603F-02E9-41DC-921E-ECF30B3D1574}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+												</Reference>
+											</ReferenceList>
+										</MusicPlaylistItem>
+										<MusicPlaylistItem Name="" ID="{CCD559AF-76DA-48FB-BAA4-C895FBDDB21C}" ShortID="269268238">
 											<PropertyList>
 												<Property Name="LoopCount" Type="int16" Value="0"/>
 												<Property Name="PlaylistItemType" Type="int16" Value="1"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Segment">
-													<ObjectRef Name="mus_temp_menu" ID="{5CA003EF-58F5-4161-A2D6-E99E76683364}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+													<ObjectRef Name="mus_final_loop_menu" ID="{330A9029-C7BB-44FA-AEC5-8B2C137CC757}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
 												</Reference>
 											</ReferenceList>
 										</MusicPlaylistItem>
@@ -1242,22 +1222,45 @@
 						</Reference>
 						<Reference Name="TransitionRoot">
 							<Custom>
-								<Transition Name="Root" ID="{FD647A79-B3FB-4FB7-9C7F-5DD16C1A0C0F}">
+								<Transition Name="Root" ID="{8EDFAF6E-BA9B-4D49-87DA-B8A2A49F91C8}">
 									<PropertyList>
 										<Property Name="IsFolder" Type="bool" Value="True"/>
 									</PropertyList>
-									<ReferenceList/>
 									<ChildrenList>
-										<Transition Name="Transition" ID="{4EF503D8-7C5F-4AA6-B114-29D123B451DF}"/>
+										<Transition Name="Transition" ID="{212ACC31-9A34-4AC3-AF19-47874FC3EE9B}">
+											<PropertyList>
+												<Property Name="PlayDestinationPreEntry" Type="bool" Value="False"/>
+												<Property Name="PlayTransitionPostExit" Type="bool" Value="False"/>
+												<Property Name="UseTransitionObject" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="TransitionObject">
+													<ObjectRef Name="mus_final_menu" ID="{F0D2603F-02E9-41DC-921E-ECF30B3D1574}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+												</Reference>
+											</ReferenceList>
+										</Transition>
+										<Transition Name="Transition" ID="{2EC5279C-A2C9-43C4-8EC4-BA8D7AFE07BC}">
+											<PropertyList>
+												<Property Name="PlayDestinationPreEntry" Type="bool" Value="False"/>
+												<Property Name="PlayTransitionPostExit" Type="bool" Value="False"/>
+												<Property Name="PlayTransitionPreEntry" Type="bool" Value="False"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="TransitionObject">
+													<ObjectRef Name="mus_final_loop_menu" ID="{330A9029-C7BB-44FA-AEC5-8B2C137CC757}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+												</Reference>
+											</ReferenceList>
+										</Transition>
 									</ChildrenList>
 								</Transition>
 							</Custom>
 						</Reference>
 					</ReferenceList>
 					<ChildrenList>
-						<Segment Name="mus_temp_menu" ID="{5CA003EF-58F5-4161-A2D6-E99E76683364}" ShortID="808526546">
+						<Segment Name="mus_final_menu" ID="{F0D2603F-02E9-41DC-921E-ECF30B3D1574}" ShortID="314190944">
 							<PropertyList>
-								<Property Name="EndPosition" Type="Real64" Value="74448.7668687173"/>
+								<Property Name="EndPosition" Type="Real64" Value="85536.7354157136"/>
+								<Property Name="Tempo" Type="Real64" Value="150"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
@@ -1268,45 +1271,45 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<Track Name="mus_temp_menu" ID="{136CB6CE-582E-4564-AECA-CB01B6BE405E}" ShortID="616966785">
+								<Track Name="mus_final_menu" ID="{4F56F0F9-9E85-49A4-8B71-F1FA7CC79667}" ShortID="886269132">
 									<ReferenceList>
 										<Reference Name="OutputBus">
 											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
 										</Reference>
 										<Reference Name="TransitionRoot">
 											<Custom>
-												<Transition Name="Root" ID="{0B18073C-B6E9-4243-975D-E17A5D27B1B3}">
+												<Transition Name="Root" ID="{E5E20577-161D-48A9-AA3C-CE55948625A8}">
 													<PropertyList>
 														<Property Name="IsFolder" Type="bool" Value="True"/>
 													</PropertyList>
-													<ReferenceList/>
 												</Transition>
 											</Custom>
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="mus_temp_menu" ID="{BB1572E6-1E66-401A-9993-ED884187D0A1}">
+										<AudioFileSource Name="mus_final_menu" ID="{C8FE78E2-CDCA-4BA0-BD73-733E5F51B856}">
 											<Language>SFX</Language>
-											<AudioFile>mus_temp_menu.wav</AudioFile>
+											<AudioFile>mus_final_menu.wav</AudioFile>
 											<MediaIDList>
-												<MediaID ID="246276170"/>
+												<MediaID ID="763526581"/>
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
 									<ObjectLists>
 										<ObjectList Name="Sequences">
-											<TrackSequence Name="" ID="{31FD8033-C881-446A-A669-7B065A7C3E72}">
+											<TrackSequence Name="" ID="{524F0586-9083-424D-96CA-A76991AFA0BD}">
 												<ObjectLists>
 													<ObjectList Name="Clips">
-														<AudioClip Name="mus_temp_menu" ID="{993B1E1B-3F71-405F-8B3C-3E4501C6E7F2}">
+														<AudioClip Name="mus_final_menu" ID="{9BDB8649-7EDF-4BBB-87C8-3C73A0849D02}">
 															<PropertyList>
-																<Property Name="EndTrimOffset" Type="Real64" Value="73916.2213344229"/>
-																<Property Name="FadeOutDuration" Type="Real64" Value="1879.80894470954"/>
+																<Property Name="EndTrimOffset" Type="Real64" Value="85536.7354157136"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
 															</PropertyList>
-															<AudioSourceRef Name="mus_temp_menu" ID="{BB1572E6-1E66-401A-9993-ED884187D0A1}"/>
+															<AudioSourceRef Name="mus_final_menu" ID="{C8FE78E2-CDCA-4BA0-BD73-733E5F51B856}"/>
 															<PropertyCurveList>
 																<PropertyCurve PropertyName="Highpass">
-																	<Curve Name="" ID="{CB34CD99-AC2C-42D7-8338-E873C07554F8}">
+																	<Curve Name="" ID="{6F04ED59-53E5-4FF5-AFB8-19204E785CF5}">
 																		<PropertyList>
 																			<Property Name="Flags" Type="int32" Value="1"/>
 																		</PropertyList>
@@ -1317,7 +1320,7 @@
 																				<Flags>5</Flags>
 																			</Point>
 																			<Point>
-																				<XPos>73.91622</XPos>
+																				<XPos>85.53674</XPos>
 																				<YPos>0</YPos>
 																				<Flags>37</Flags>
 																			</Point>
@@ -1325,7 +1328,7 @@
 																	</Curve>
 																</PropertyCurve>
 																<PropertyCurve PropertyName="Lowpass">
-																	<Curve Name="" ID="{0640CE7D-F1E7-4CAD-B918-6D9401C3F0C1}">
+																	<Curve Name="" ID="{91D817FE-85D9-4010-AB7A-C744C311F97D}">
 																		<PropertyList>
 																			<Property Name="Flags" Type="int32" Value="1"/>
 																		</PropertyList>
@@ -1336,7 +1339,7 @@
 																				<Flags>5</Flags>
 																			</Point>
 																			<Point>
-																				<XPos>73.91622</XPos>
+																				<XPos>85.53674</XPos>
 																				<YPos>0</YPos>
 																				<Flags>37</Flags>
 																			</Point>
@@ -1344,7 +1347,7 @@
 																	</Curve>
 																</PropertyCurve>
 																<PropertyCurve PropertyName="Volume">
-																	<Curve Name="" ID="{7ACBABBE-AA53-4BA3-8FEE-5FA30E6E708E}">
+																	<Curve Name="" ID="{4CDFE738-6F7A-4026-A90D-4F66FBC6056F}">
 																		<PropertyList>
 																			<Property Name="Flags" Type="int32" Value="3"/>
 																		</PropertyList>
@@ -1355,7 +1358,12 @@
 																				<Flags>5</Flags>
 																			</Point>
 																			<Point>
-																				<XPos>73.91622</XPos>
+																				<XPos>17.38506</XPos>
+																				<YPos>0</YPos>
+																				<Flags>0</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>85.53674</XPos>
 																				<YPos>0</YPos>
 																				<Flags>37</Flags>
 																			</Point>
@@ -1373,15 +1381,273 @@
 							</ChildrenList>
 							<ObjectLists>
 								<ObjectList Name="Cues">
-									<Cue Name="Entry Cue" ID="{01D9DD79-31DC-431E-8CD3-5E638B5D602B}">
-										<PropertyList>
-											<Property Name="TimeMs" Type="Real64" Value="10909.0909090909"/>
-										</PropertyList>
-									</Cue>
-									<Cue Name="Exit Cue" ID="{FFA8364C-1523-479D-96F2-B92A0D863FA9}">
+									<Cue Name="Entry Cue" ID="{CECEA3BC-7738-458E-8F52-9717136058D9}"/>
+									<Cue Name="Exit Cue" ID="{B0BDE82A-89B0-47C8-AD7F-EBAD3BF3BC82}">
 										<PropertyList>
 											<Property Name="CueType" Type="int16" Value="1"/>
-											<Property Name="TimeMs" Type="Real64" Value="72000"/>
+											<Property Name="TimeMs" Type="Real64" Value="78545.4545454545"/>
+										</PropertyList>
+									</Cue>
+								</ObjectList>
+							</ObjectLists>
+						</Segment>
+						<Segment Name="mus_final_loop_menu" ID="{330A9029-C7BB-44FA-AEC5-8B2C137CC757}" ShortID="195468387">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="83189.9860961203"/>
+								<Property Name="Tempo" Type="Real64" Value="150"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Track Name="mus_final_menu" ID="{27080695-B061-4BA6-B9E8-44E9864E274C}" ShortID="453162448">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{33E08E8A-6245-4EFE-85C4-EFAA72BDBF7D}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="mus_final_menu" ID="{D86E94AC-6CC9-4A56-A8CE-DB948326A607}">
+											<Language>SFX</Language>
+											<AudioFile>mus_final_menu.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="763526581"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{8DA72370-9A92-433F-8C63-C0836C09A4EC}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="mus_final_menu" ID="{D4DB1C84-D9B9-4D43-A112-B679DB865570}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="83189.9860961204"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="mus_final_menu" ID="{D86E94AC-6CC9-4A56-A8CE-DB948326A607}"/>
+															<PropertyCurveList>
+																<PropertyCurve PropertyName="Highpass">
+																	<Curve Name="" ID="{BBFDA193-18CE-4B28-BA32-90379A84D042}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>83.18999</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+																<PropertyCurve PropertyName="Lowpass">
+																	<Curve Name="" ID="{B9225E61-7500-455A-BF6A-3F871956DAB2}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>83.18999</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+																<PropertyCurve PropertyName="Volume">
+																	<Curve Name="" ID="{FD50A43B-41A6-4F5D-9CB7-8772B2A2B403}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>17.38506</XPos>
+																				<YPos>0</YPos>
+																				<Flags>0</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>83.18999</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</PropertyCurve>
+															</PropertyCurveList>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Cue Name="Entry Cue" ID="{FA85831E-4D86-4068-9822-F831AD990B60}">
+										<PropertyList>
+											<Property Name="TimeMs" Type="Real64" Value="17454.5454545455"/>
+										</PropertyList>
+									</Cue>
+									<Cue Name="Exit Cue" ID="{7FE45A7A-3E9E-4966-8A38-85225EDA5ED1}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="78545.4545454545"/>
+										</PropertyList>
+									</Cue>
+								</ObjectList>
+							</ObjectLists>
+						</Segment>
+					</ChildrenList>
+				</MusicPlaylistContainer>
+				<MusicPlaylistContainer Name="Level 3 Music" ID="{591C3BF0-4852-4400-8C40-AE5A7DBA3A42}" ShortID="74585306">
+					<PropertyList>
+						<Property Name="Lowpass" Type="int16">
+							<ValueList>
+								<Value>30</Value>
+							</ValueList>
+						</Property>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-20</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+						</Reference>
+						<Reference Name="PlaylistRoot">
+							<Custom>
+								<MusicPlaylistItem Name="" ID="{B69D740A-CC66-460B-BBAD-D94F8FC87E3B}" ShortID="592824853">
+									<ChildrenList>
+										<MusicPlaylistItem Name="" ID="{3307B8AD-5081-49EE-8F76-B63D826CF4FB}" ShortID="54534935">
+											<PropertyList>
+												<Property Name="LoopCount" Type="int16" Value="0"/>
+												<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Segment">
+													<ObjectRef Name="mus_level_03" ID="{3BBF1889-3A59-483C-9951-2125E29A5722}" WorkUnitID="{2FE3C6E0-996C-4633-AC04-DF3D7C363943}"/>
+												</Reference>
+											</ReferenceList>
+										</MusicPlaylistItem>
+									</ChildrenList>
+								</MusicPlaylistItem>
+							</Custom>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<Transition Name="Root" ID="{1172997D-AA16-40C8-8368-D6066E03F5DC}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ChildrenList>
+										<Transition Name="Transition" ID="{0C9CADAF-FE92-4960-8852-F988633A96E1}"/>
+									</ChildrenList>
+								</Transition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Segment Name="mus_level_03" ID="{3BBF1889-3A59-483C-9951-2125E29A5722}" ShortID="297492944">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="65500"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E13AF1CC-C8DC-4D22-B9A1-D6D743901403}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Track Name="Level 3 ost" ID="{FF27C15F-8396-48CC-A28B-8DB5226A708C}" ShortID="573422202">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{01DD8EA7-5288-409D-84E3-7BE6DAB19E23}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<Transition Name="Root" ID="{AADEDCAD-0005-4DF8-BD98-593BBB8ADB4C}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+												</Transition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Level 3 ost" ID="{FEFB70EB-DEA2-4A57-9141-6C902BC1703F}">
+											<Language>SFX</Language>
+											<AudioFile>Level 3 ost.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1021310048"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<TrackSequence Name="" ID="{A1BACEED-69B6-49D8-870B-E9DFF6DC716F}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<AudioClip Name="Level 3 ost" ID="{18F9B8CA-421F-494E-AB56-53D31A76E9EC}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="65500"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="Level 3 ost" ID="{FEFB70EB-DEA2-4A57-9141-6C902BC1703F}"/>
+														</AudioClip>
+													</ObjectList>
+												</ObjectLists>
+											</TrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</Track>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Cue Name="Entry Cue" ID="{FC1526B6-3214-46CC-92D8-0FEB0C045F47}"/>
+									<Cue Name="Exit Cue" ID="{005BBB34-46D1-4390-877A-C5591F0FBB3B}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="65500"/>
 										</PropertyList>
 									</Cue>
 								</ObjectList>
