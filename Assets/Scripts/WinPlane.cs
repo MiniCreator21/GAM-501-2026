@@ -35,7 +35,11 @@ public class WinPlane : MonoBehaviour
                 }
             }
             if (!enoughItems) NotEnoughItems();
-            else StartNextLevel();
+            else 
+            {
+                StartNextLevel();
+                if (SceneManager.GetActiveScene().buildIndex >= noOfLevels) player.GameWin();
+            }
         }
     }
 }

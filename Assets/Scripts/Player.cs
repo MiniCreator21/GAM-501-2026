@@ -17,6 +17,7 @@ public class Player : MonoBehaviour
     [SerializeField] private float staminaRegenWaitTime = 2f;
     public float stamina = 60f;
     private bool staminaRegenerating = false;
+    private bool gameWon = false;
     #endregion
 
     #region Movement Variables 
@@ -166,6 +167,7 @@ public class Player : MonoBehaviour
     #region Stamina
     private void TakeStamina(float staminaTaken)
     {
+        if (gameWon) return;
         stamina -= staminaTaken;
         stamina = Mathf.Clamp(stamina, 0f, maxStamina);
     }
@@ -197,6 +199,7 @@ public class Player : MonoBehaviour
     #region Health
     public void Damage(float amount, GameObject attacker)
     {
+        if (gameWon) return;
         lives -= amount;
         lives = Mathf.Round(lives * 100f) / 100f;
         lives = Mathf.Clamp(lives, 0f, maxLives);
@@ -211,6 +214,7 @@ public class Player : MonoBehaviour
 
     private bool CheckForDeath()
     {
+        if (gameWon) return false;
         if (lives <= 0) return true;
         else return false;
     }
@@ -266,4 +270,10 @@ public class Player : MonoBehaviour
         inputActions.Disable();
     }
     #endregion
+
+    public void GameWin()
+    {
+        gameWon = true;
+        Debug.Log("YAAYYYY!!!!!!");
+    }
 }
