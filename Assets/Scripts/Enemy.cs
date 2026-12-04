@@ -10,6 +10,13 @@ public class Enemy : MonoBehaviour
     [SerializeField] private EnemyState currentState = EnemyState.Idle;
     #endregion
 
+    #region Attack Variables
+    [Header ("Attack")]
+    [SerializeField] private float damage = 0.5f;
+    private bool playerInAttackRange = false;
+    private bool damagePause = false;
+    #endregion
+
     #region Movement Variables 
     private Vector2 targetDirection = Vector2.zero;
 
@@ -150,6 +157,35 @@ public class Enemy : MonoBehaviour
             return true;
         }
         return false;
+    }
+    #endregion
+
+    #region Player Attacking
+    private IEnumerator AttackPlayer()
+    {
+        if (damagePause) yield break;
+        player.Damage(damage, gameObject);
+        audioManager.AnglerFish_Attack_Trigger(gameObject);
+        damagePause = true;
+        yield return new WaitForSeconds(2f);
+        damagePause = false;
+        if (playerInAttackRange) StartCoroutine(AttackPlayer());
+    }
+
+    public void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
+        {
+            playerInAttackRange = true;
+            if (!damagePause) StartCoroutine(AttackPlayer());
+        }
+    }
+    public void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
+        {
+            playerInAttackRange = false;
+        }
     }
     #endregion
 
