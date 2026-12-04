@@ -9,7 +9,8 @@ public class Poison : MonoBehaviour
     [SerializeField] private float timeBeforePoisonFall = 10f;
     private float speed;
     private bool poisonPaused = false;
-    [SerializeField] private float poisonDamage = 0.2f;
+    [SerializeField] private float poisonDamage = 0.05f;
+    private bool poisonDamagePaused = false;
     private bool poisonPlayer = false;
     private Player player;
 
@@ -38,8 +39,11 @@ public class Poison : MonoBehaviour
 
     private IEnumerator PoisonPlayer()
     {
+        if (poisonDamagePaused) yield break;
         player.Damage(poisonDamage, gameObject);
+        poisonDamagePaused = true;
         yield return new WaitForSeconds(1f);
+        poisonDamagePaused = false;
         if (poisonPlayer) StartCoroutine(PoisonPlayer());
     }
 
@@ -48,7 +52,7 @@ public class Poison : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             poisonPlayer = true;
-            StartCoroutine(PoisonPlayer());
+            if (!poisonDamagePaused) StartCoroutine(PoisonPlayer());
         }
     }
 
