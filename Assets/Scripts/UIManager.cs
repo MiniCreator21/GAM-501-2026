@@ -1,6 +1,8 @@
+using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class UIManager : MonoBehaviour
@@ -13,6 +15,11 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameObject collectedItemsIndicator;
     private List<TMP_Text> itemNumberTexts;
     [SerializeField] private GameObject collectedItemIcon;
+    [SerializeField] private float messageShowTime = 8f;
+    [SerializeField] private GameObject notEnoughItemsMsg;
+    [SerializeField] private GameObject youWinMsg;
+    [SerializeField] private GameObject youLoseMsg;
+    [SerializeField] private WinPlane winPlane;
     private Player player;
 
     void Start()
@@ -20,6 +27,13 @@ public class UIManager : MonoBehaviour
         player = GameObject.FindGameObjectWithTag("Player").GetComponent<Player>();
         UpdateLivesIndicatorUpdateSpeed();
         InitialiseCollectedItemsIndicator();
+        InitialiseMessages();
+    }
+    private void InitialiseMessages()
+    {
+        notEnoughItemsMsg.SetActive(false);
+        youWinMsg.SetActive(false);
+        youLoseMsg.SetActive(false);
     }
     private void InitialiseCollectedItemsIndicator()
     {
@@ -59,7 +73,30 @@ public class UIManager : MonoBehaviour
     {
         for (int i = 0; i < player.itemsCollected.Length; i++)
         {
-            itemNumberTexts[i].text = "x" + player.itemsCollected[i];
+            itemNumberTexts[i].text = player.itemsCollected[i] + "/" + winPlane.itemRequirements[i];
         }
+    }
+
+    private IEnumerator WaitMessageTimer(GameObject message)
+    {
+        yield return new WaitForSeconds(messageShowTime);
+        message.SetActive(false);
+    }
+    public void ShowNotEnoughItemsMsg()
+    {
+        notEnoughItemsMsg.SetActive(true);
+        StartCoroutine(WaitMessageTimer(notEnoughItemsMsg));
+    }
+    public void ShowLose()
+    {
+        youLoseMsg.SetActive(true);
+    }
+    public void ShowWin()
+    {
+        youWinMsg.SetActive(true);
+    }
+    public void ToMainMenu()
+    {
+        SceneManager.LoadScene(0);
     }
 }
