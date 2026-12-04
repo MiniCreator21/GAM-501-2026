@@ -257,5 +257,11 @@ public class Player : MonoBehaviour
         inputActions.Player.Sprint.started -= OnSprint;
         inputActions.Player.Sprint.canceled -= OnSprint;
     }
+    void OnDestroy()
+    {
+        inputActions.Player.Sprint.started -= OnSprint;
+        inputActions.Player.Sprint.canceled -= OnSprint;
+        inputActions.Disable();
+    }
     #endregion
 }

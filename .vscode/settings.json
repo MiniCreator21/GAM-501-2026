@@ -67,5 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "GAM-501-2026.slnx"
+    "dotnet.defaultSolution": "GAM-501-2026.slnx",
+    "dotnet.enableWorkspaceBasedDevelopment": false
 }
