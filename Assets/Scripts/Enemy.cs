@@ -122,6 +122,7 @@ public class Enemy : MonoBehaviour
     #region Player Checking 
     private bool CheckForPlayer()
     {
+        if (!player) return false;
         Vector2 directionToPlayer = ((Vector2)player.transform.position - ((Vector2)transform.position + eyePosition)).normalized;
         if (Mathf.Abs(Vector2.SignedAngle(transform.right, directionToPlayer)) > 100) return false;
         

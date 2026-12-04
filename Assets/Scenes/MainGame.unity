@@ -3348,7 +3348,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6cff1689dd899aa4f8909671b02cd1c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  livesIndicatorUpdateTime: 1.5
+  livesIndicatorUpdateTime: 0.1
   livesIndicator: {fileID: 320929817}
   staminaBar: {fileID: 1302530797}
   collectedItemsIndicator: {fileID: 1007266346}
@@ -6390,6 +6390,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 6e8f66b22a46c2f4c9ede204c8cda1c1, type: 2}
   - {fileID: 11400000, guid: bfc8ab0cd02f5994ab45321f5fa17a5a, type: 2}
   itemsCollected: 
+  uIManager: {fileID: 456532973}
   audioManager: {fileID: 1725477680}
 --- !u!50 &1501379562
 Rigidbody2D:

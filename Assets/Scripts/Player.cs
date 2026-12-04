@@ -42,6 +42,7 @@ public class Player : MonoBehaviour
     
     #region Dependencies 
     [Header ("Dependencies")]
+    [SerializeField] private UIManager uIManager;
     [SerializeField] private AudioManager audioManager;
     private Camera mainCamera;
     private Rigidbody2D rb;
@@ -79,8 +80,9 @@ public class Player : MonoBehaviour
         if (!playerDefeated) if (CheckForDeath())
         {
             playerDefeated = true;
-            Debug.Log("YOU DIED.");
+            uIManager.ShowLose();
             audioManager.Player_Defeated_Trigger();
+            Destroy(gameObject);
         }
     }
     
